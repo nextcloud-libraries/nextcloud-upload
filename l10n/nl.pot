@@ -1,5 +1,4 @@
 # Translators:
-# Joas Schilling, 2024
 # Joris deLeeuw, 2025
 # Stephan Paternotte <stephan@paternottes.net>, 2025
 # Sebastiaan Veld <sebastiaan.veld@virtfields.nl>, 2026
@@ -21,7 +20,7 @@ msgid "\"{segment}\" is a forbidden file type."
 msgstr "\"{segment}\" is een verboden bestandstype."
 
 msgid "\"{segment}\" is not allowed inside a file or folder name."
-msgstr "\"{segment}\" is niet toegestaan in een bestand of mapnaam."
+msgstr "\"{segment}\" is niet toegestaan in een bestands- of mapnaam."
 
 msgid "{seconds} seconds left"
 msgid_plural "{seconds} seconds left"
@@ -33,7 +32,7 @@ msgid "{time} left"
 msgstr "{time} resterend"
 
 msgid "a few seconds left"
-msgstr "Nog een paar seconden over"
+msgstr "nog een paar seconden"
 
 msgid "All files"
 msgstr "Alle bestanden"
@@ -57,7 +56,7 @@ msgid "Continue"
 msgstr "Doorgaan"
 
 msgid "Create new"
-msgstr "Nieuw aanmaken"
+msgstr "Nieuw maken"
 
 msgid "estimating time left"
 msgstr "resterende tijd schatten"
@@ -82,7 +81,7 @@ msgid "Failed to upload the file"
 msgstr "Het uploaden van het bestand is mislukt"
 
 msgid "Filenames must not end with \"{segment}\"."
-msgstr "Bestandsnamen mogen niet eindigen met \"{segment}\"."
+msgstr "Bestandsnamen mogen niet eindigen op \"{segment}\"."
 
 msgid "Invalid filename"
 msgstr "Ongeldige bestandsnaam"
@@ -94,10 +93,10 @@ msgstr ""
 "wilt behouden."
 
 msgid "Keep both"
-msgstr "Bewaar beide"
+msgstr "Beide behouden"
 
 msgid "Last modified date unknown"
-msgstr "Laatst gewijzigde datum onbekend"
+msgstr "Datum laatste aanpassing onbekend"
 
 msgid "New"
 msgstr "Nieuw"
@@ -124,10 +123,10 @@ msgid "Select all checkboxes"
 msgstr "Alle opties selecteren"
 
 msgid "Select file to keep"
-msgstr "Selecteer bestand om te behouden"
+msgstr "Bestand selecteren om te behouden"
 
 msgid "Select files to keep"
-msgstr "Selecteer bestanden om te behouden"
+msgstr "Bestanden selecteren om te behouden"
 
 msgid "Skip"
 msgstr "Overslaan"
@@ -144,7 +143,7 @@ msgid "Upload"
 msgstr "Uploaden"
 
 msgid "Upload files"
-msgstr "Upload bestanden"
+msgstr "Bestanden uploaden"
 
 msgid "Upload finished"
 msgstr "Upload afgerond"
@@ -161,7 +160,7 @@ msgid "Upload from device"
 msgstr "Uploaden vanaf apparaat"
 
 msgid "Upload has been cancelled"
-msgstr "Upload is geanulleerd"
+msgstr "Upload is geannuleerd"
 
 msgid "Upload has been skipped"
 msgstr "Upload is overgeslagen"
