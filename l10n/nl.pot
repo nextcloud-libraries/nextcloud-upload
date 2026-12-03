@@ -3,10 +3,12 @@
 # Joris deLeeuw, 2025
 # Stephan Paternotte <stephan@paternottes.net>, 2025
 # Sebastiaan Veld <sebastiaan.veld@virtfields.nl>, 2026
+# Alexander van Steen, 2026
+# Bram Stoelinga, 2026
 # 
 msgid ""
 msgstr ""
-"Last-Translator: Sebastiaan Veld <sebastiaan.veld@virtfields.nl>, 2026\n"
+"Last-Translator: Bram Stoelinga, 2026\n"
 "Language-Team: Dutch (https://app.transifex.com/nextcloud/teams/64236/nl/)\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: nl\n"
@@ -144,6 +146,14 @@ msgstr "Uploaden"
 msgid "Upload files"
 msgstr "Upload bestanden"
 
+msgid "Upload finished"
+msgstr "Upload afgerond"
+
+msgid "Upload finished: {count} file uploaded"
+msgid_plural "Upload finished: {count} files uploaded"
+msgstr[0] "Upload afgerond: {count} bestand geüpload"
+msgstr[1] "Upload afgerond: {count} bestanden geüpload"
+
 msgid "Upload folders"
 msgstr "Mappen uploaden"
 
@@ -159,15 +169,43 @@ msgstr "Upload is overgeslagen"
 msgid "Upload of \"{folder}\" has been skipped"
 msgstr "Upload van \"{folder}\" is overgeslagen"
 
+msgid "Upload of \"{name}\" finished"
+msgstr "Upload van \"{name}\" afgerond"
+
 msgid "Upload progress"
 msgstr "Uploadvoortgang"
 
+msgid "Upload progress: {progress}%"
+msgstr "Uploadvoortgang: {progress}%"
+
+msgid "Upload progress: {progress}%, total size {size}"
+msgstr "Uploadvoortgang: {progress}%, totale grootte {size}"
+
+msgid "Upload started"
+msgstr "Upload gestart"
+
+msgid "Upload started: {count} file"
+msgid_plural "Upload started: {count} files"
+msgstr[0] "Upload gestart: {count} bestand"
+msgstr[1] "Upload gestart: {count} bestanden"
+
+msgid "Upload started: {count} file ({size})"
+msgid_plural "Upload started: {count} files ({size})"
+msgstr[0] "Upload gestart: {count} bestand ({size})"
+msgstr[1] "Upload gestart: {count} bestanden ({size})"
+
+msgid "Upload started: {name}"
+msgstr "Upload gestart: {name}"
+
+msgid "Upload started: {name} ({size})"
+msgstr "Upload gestart: {name} ({size})"
+
 msgid ""
-"When a new folder is selected, any conflicting files within it will also be "
-"overwritten."
+"When a new folder is selected, any files within the existing folder will be "
+"overwritten, including non-conflicting files."
 msgstr ""
-"Wanneer een nieuwe map wordt geselecteerd, worden eventuele conflicterende "
-"bestanden daarin ook overschreven."
+"Wanneer een nieuwe map wordt geselecteerd, worden alle bestanden in de "
+"bestaande map overschreven, ook bestanden zonder conflict."
 
 msgid ""
 "When a new folder is selected, the content is written into the existing "
