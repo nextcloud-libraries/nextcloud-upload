@@ -75,7 +75,7 @@
     "@nextcloud/vue": "^8.42.0",
     "@tsconfig/cypress": "^1.0.6",
     "@types/gettext-parser": "^9.0.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@vitejs/plugin-vue": "npm:@vitejs/plugin-vue2@>=2.3.4",
     "@vitest/coverage-v8": "^5.1.1",
     "@vue/tsconfig": "^0.5.1",
