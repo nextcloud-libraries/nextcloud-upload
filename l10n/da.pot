@@ -175,10 +175,10 @@ msgid "Upload progress"
 msgstr "Overførselsstatus"
 
 msgid "Upload progress: {progress}%"
-msgstr "Overførselsstatus: {progress} %"
+msgstr "Overførselsstatus: {progress}%"
 
 msgid "Upload progress: {progress}%, total size {size}"
-msgstr "Overførselsstatus: {progress} %, samlet størrelse {size}"
+msgstr "Overførselsstatus: {progress}%, samlet størrelse {size}"
 
 msgid "Upload started"
 msgstr "Overførslen er startet"
