@@ -4,10 +4,11 @@
 # Martin Bonde <Martin@maboni.dk>, 2024
 # Jørgen Hertz Thygesen, 2026
 # Christian Koerner, 2026
+# Ronny Buelund <mail@rbuelund.dk>, 2026
 # 
 msgid ""
 msgstr ""
-"Last-Translator: Christian Koerner, 2026\n"
+"Last-Translator: Ronny Buelund <mail@rbuelund.dk>, 2026\n"
 "Language-Team: Danish (https://app.transifex.com/nextcloud/teams/64236/da/)\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: da\n"
@@ -41,7 +42,7 @@ msgid "An item with the same name already exists in {dirname}."
 msgstr "Der findes allerede et element med samme navn i {dirname}."
 
 msgid "assembling"
-msgstr "samler"
+msgstr "samler filen - vent venligst, det kan tage lang tid!"
 
 msgid "Cancel"
 msgstr "Annuller"
