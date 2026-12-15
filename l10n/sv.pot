@@ -109,7 +109,7 @@ msgid "New version"
 msgstr "Ny version"
 
 msgid "paused"
-msgstr "pausad"
+msgstr "pausat"
 
 msgid "Rename"
 msgstr "Byt namn"
@@ -161,7 +161,7 @@ msgid "Upload has been cancelled"
 msgstr "Uppladdningen har avbrutits"
 
 msgid "Upload has been skipped"
-msgstr "Uppladdningen har hoppats över"
+msgstr "Uppladdningen har avaktiverats"
 
 msgid "Upload of \"{folder}\" has been skipped"
 msgstr "Uppladdningen av ”{folder}” har hoppats över"
