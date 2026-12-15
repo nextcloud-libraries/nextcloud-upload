@@ -161,10 +161,10 @@ msgid "Upload has been cancelled"
 msgstr "Uppladdningen har avbrutits"
 
 msgid "Upload has been skipped"
-msgstr "Uppladdningen har avaktiverats"
+msgstr "Uppladdningen har hoppats över"
 
 msgid "Upload of \"{folder}\" has been skipped"
-msgstr "Uppladdningen av ”{folder}” har hoppats över"
+msgstr "Uppladdningen av ”{folder}” hoppades över"
 
 msgid "Upload of \"{name}\" finished"
 msgstr "Uppladdningen av \"{name}\" är klar"
@@ -173,10 +173,10 @@ msgid "Upload progress"
 msgstr "Uppladdningsförlopp"
 
 msgid "Upload progress: {progress}%"
-msgstr "Uppladdningens förlopp: {progress} %"
+msgstr "Uppladdning: {progress} %"
 
 msgid "Upload progress: {progress}%, total size {size}"
-msgstr "Uppladdningens förlopp: {progress} %, total storlek {size}"
+msgstr "Uppladdning: {progress} %, total storlek {size}"
 
 msgid "Upload started"
 msgstr "Uppladdningen har startat"
@@ -209,7 +209,7 @@ msgid ""
 "folder and a recursive conflict resolution is performed."
 msgstr ""
 "När en ny mapp väljs skrivs dess innehåll till den befintliga mappen och "
-"konflikter löses rekursivt."
+"namnkonflikter hanteras rekursivt."
 
 msgid ""
 "You can either rename the file, skip this file or cancel the whole "
