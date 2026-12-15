@@ -40,7 +40,7 @@ msgid "An item with the same name already exists in {dirname}."
 msgstr "Ett objekt med samma namn finns redan i {dirname}."
 
 msgid "assembling"
-msgstr "sammanfogar"
+msgstr "sammanställer"
 
 msgid "Cancel"
 msgstr "Avbryt"
@@ -109,7 +109,7 @@ msgid "New version"
 msgstr "Ny version"
 
 msgid "paused"
-msgstr "pausad"
+msgstr "pausat"
 
 msgid "Rename"
 msgstr "Byt namn"
@@ -161,10 +161,10 @@ msgid "Upload has been cancelled"
 msgstr "Uppladdningen har avbrutits"
 
 msgid "Upload has been skipped"
-msgstr "Uppladdningen har hoppats över"
+msgstr "Uppladdningen har avaktiverats"
 
 msgid "Upload of \"{folder}\" has been skipped"
-msgstr "Uppladdningen av \"{folder}\" har hoppats över"
+msgstr "Uppladdningen av ”{folder}” har hoppats över"
 
 msgid "Upload of \"{name}\" finished"
 msgstr "Uppladdningen av \"{name}\" är klar"
