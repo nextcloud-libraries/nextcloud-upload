@@ -8,10 +8,11 @@
 # Igor Orlov, 2025
 # NGC206, 2026
 # Alex <kekcuha@gmail.com>, 2026
+# Alina Skalyga, 2026
 # 
 msgid ""
 msgstr ""
-"Last-Translator: Alex <kekcuha@gmail.com>, 2026\n"
+"Last-Translator: Alina Skalyga, 2026\n"
 "Language-Team: Russian (https://app.transifex.com/nextcloud/teams/64236/ru/)\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: ru\n"
@@ -62,7 +63,7 @@ msgid "Continue"
 msgstr "Продолжить"
 
 msgid "Create new"
-msgstr "Создать новое"
+msgstr "Создать"
 
 msgid "estimating time left"
 msgstr "оценка оставшегося времени"
