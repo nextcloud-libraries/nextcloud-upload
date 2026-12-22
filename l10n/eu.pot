@@ -1,36 +1,223 @@
-# 
 # Translators:
-# Unai Tolosa Pontesta <utolosa002@gmail.com>, 2022
+# Joas Schilling, 2024
+# Iametza Interaktiboa, 2026
 # 
 msgid ""
 msgstr ""
-"Last-Translator: Unai Tolosa Pontesta <utolosa002@gmail.com>, 2022\n"
-"Language-Team: Basque (https://www.transifex.com/nextcloud/teams/64236/eu/)\n"
+"Last-Translator: Iametza Interaktiboa, 2026\n"
+"Language-Team: Basque (https://app.transifex.com/nextcloud/teams/64236/eu/)\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: eu\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-msgid "{seconds} seconds left"
-msgstr "{seconds} segundo geratzen dira"
+msgid "\"{segment}\" is a forbidden file or folder name."
+msgstr "\"{segment}\" fitxategi- edo karpeta-izen debekatua da."
 
-#. time has the format 00:00:00
+msgid "\"{segment}\" is a forbidden file type."
+msgstr "\"{segment}\" fitxategi mota debekatua da."
+
+msgid "\"{segment}\" is not allowed inside a file or folder name."
+msgstr ""
+"\"{segment}\" ez dago baimenduta fitxategi- edo karpeta-izen baten barruan."
+
+msgid "{seconds} seconds left"
+msgid_plural "{seconds} seconds left"
+msgstr[0] "{seconds} segundo geratzen dira"
+msgstr[1] "{seconds} segundo geratzen dira"
+
+#. TRANSLATORS time has the format 00:00:00
 msgid "{time} left"
 msgstr "{time} geratzen da"
 
 msgid "a few seconds left"
 msgstr "segundo batzuk geratzen dira"
 
-msgid "Add"
-msgstr "Gehitu"
+msgid "All files"
+msgstr "Fitxategi guztiak"
+
+msgid "An item with the same name already exists in {dirname}."
+msgstr "Izen bereko elementu bat badago dagoeneko hemen: {dirname}."
+
+msgid "assembling"
+msgstr "muntatzen"
+
+msgid "Cancel"
+msgstr "Utzi"
+
+msgid "Cancel the entire operation"
+msgstr "Utzi eragiketa osoa"
 
 msgid "Cancel uploads"
 msgstr "Ezeztatu igoerak"
 
+msgid "Continue"
+msgstr "Jarraitu"
+
+msgid "Create new"
+msgstr "Sortu berria"
+
 msgid "estimating time left"
 msgstr "kalkulatutako geratzen den denbora"
+
+msgid "Existing files"
+msgstr "Dauden fitxategiak"
+
+msgid ""
+"Existing files and folders will be deleted if not selected. If both are "
+"chosen, they will be renamed."
+msgstr ""
+"Dauden fitxategiak eta karpetak ezabatu egingo dira hautatzen ez badira. "
+"Biak aukeratzen badira, berrizendatu egingo dira."
+
+msgid "Existing version"
+msgstr "Dagoen bertsioa"
+
+msgid "Failed to assemble the chunks together"
+msgstr "Ezin izan dira zatiak elkartu"
+
+msgid "Failed to upload the file"
+msgstr "Ezin izan da fitxategia igo"
+
+msgid "Filenames must not end with \"{segment}\"."
+msgstr "Fitxategi-izenak ezin dira \"{segment}\"-rekin amaitu."
+
+msgid "Invalid filename"
+msgstr "Fitxategi-izen baliogabea"
+
+msgid ""
+"Items with the same name already exist in {dirname}, select which to keep."
+msgstr ""
+"Izen bereko elementuak badaude dagoeneko hemen: {dirname}. Hautatu zein "
+"mantendu."
+
+msgid "Keep both"
+msgstr "Mantendu biak"
+
+msgid "Last modified date unknown"
+msgstr "Azken aldaketa-data ezezaguna"
+
+msgid "New"
+msgstr "Berria"
+
+msgid "New filename"
+msgstr "Fitxategi berria"
+
+msgid "New files"
+msgstr "Fitxategi berriak"
+
+msgid "New version"
+msgstr "Bertsio berria"
 
 msgid "paused"
 msgstr "geldituta"
 
+msgid "Rename"
+msgstr "Berrizendatu"
+
+msgid "Replace"
+msgstr "Ordeztu"
+
+msgid "Select all checkboxes"
+msgstr "Hautatu kontrol-lauki guztiak"
+
+msgid "Select file to keep"
+msgstr "Hautatu mantendu beharreko fitxategia"
+
+msgid "Select files to keep"
+msgstr "Hautatu mantendu beharreko fitxategiak"
+
+msgid "Skip"
+msgstr "Saltatu"
+
+msgid "Skip {count} file"
+msgid_plural "Skip {count} files"
+msgstr[0] "Saltatu fitxategi {count}"
+msgstr[1] "Saltatu {count} fitxategi"
+
+msgid "Unknown size"
+msgstr "Tamaina ezezaguna"
+
+msgid "Upload"
+msgstr "Igo"
+
 msgid "Upload files"
 msgstr "Igo fitxategiak"
+
+msgid "Upload finished"
+msgstr "Igoera amaitu da"
+
+msgid "Upload finished: {count} file uploaded"
+msgid_plural "Upload finished: {count} files uploaded"
+msgstr[0] "Igoera amaitu da: fitxategi {count} igo da"
+msgstr[1] "Igoera amaitu da: {count} fitxategi igo dira"
+
+msgid "Upload folders"
+msgstr "Igo karpetak"
+
+msgid "Upload from device"
+msgstr "Igo gailutik"
+
+msgid "Upload has been cancelled"
+msgstr "Igoera bertan behera utzi da"
+
+msgid "Upload has been skipped"
+msgstr "Igoera saltatu da"
+
+msgid "Upload of \"{folder}\" has been skipped"
+msgstr "\"{folder}\" karpetaren igoera saltatu da"
+
+msgid "Upload of \"{name}\" finished"
+msgstr "\"{name}\" fitxategiaren igoera amaitu da"
+
+msgid "Upload progress"
+msgstr "Igoeraren aurrerapena"
+
+msgid "Upload progress: {progress}%"
+msgstr "Igoeraren aurrerapena: % {progress}"
+
+msgid "Upload progress: {progress}%, total size {size}"
+msgstr "Igoeraren aurrerapena: % {progress}, tamaina guztira: {size}"
+
+msgid "Upload started"
+msgstr "Igoera hasi da"
+
+msgid "Upload started: {count} file"
+msgid_plural "Upload started: {count} files"
+msgstr[0] "Igoera hasi da: fitxategi {count}"
+msgstr[1] "Igoera hasi da: {count} fitxategi"
+
+msgid "Upload started: {count} file ({size})"
+msgid_plural "Upload started: {count} files ({size})"
+msgstr[0] "Igoera hasi da: fitxategi {count} ({size})"
+msgstr[1] "Igoera hasi da: {count} fitxategi ({size})"
+
+msgid "Upload started: {name}"
+msgstr "Igoera hasi da: {name}"
+
+msgid "Upload started: {name} ({size})"
+msgstr "Igoera hasi da: {name} ({size})"
+
+msgid ""
+"When a new folder is selected, any files within the existing folder will be "
+"overwritten, including non-conflicting files."
+msgstr ""
+"Karpeta berri bat hautatzen denean, lehendik dagoen karpetako fitxategi "
+"guztiak gainidatziko dira, gatazkarik ez dutenak barne."
+
+msgid ""
+"When a new folder is selected, the content is written into the existing "
+"folder and a recursive conflict resolution is performed."
+msgstr ""
+"Karpeta berri bat hautatzen denean, edukia lehendik dagoen karpetan idazten "
+"da eta gatazken ebazpen errekurtsibo bat egiten da."
+
+msgid ""
+"You can either rename the file, skip this file or cancel the whole "
+"operation."
+msgstr ""
+"Fitxategia berrizendatu, fitxategi hau saltatu edo eragiketa osoa bertan "
+"behera utz dezakezu."
+
+msgid "You need to select at least one version of each file to continue."
+msgstr ""
+"Fitxategi bakoitzaren bertsio bat gutxienez hautatu behar duzu jarraitzeko."
