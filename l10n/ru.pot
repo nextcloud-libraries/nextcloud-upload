@@ -7,12 +7,12 @@
 # Александр, 2025
 # Igor Orlov, 2025
 # NGC206, 2026
-# Alex <kekcuha@gmail.com>, 2026
 # Alina Skalyga, 2026
+# Alex <kekcuha@gmail.com>, 2026
 # 
 msgid ""
 msgstr ""
-"Last-Translator: Alina Skalyga, 2026\n"
+"Last-Translator: Alex <kekcuha@gmail.com>, 2026\n"
 "Language-Team: Russian (https://app.transifex.com/nextcloud/teams/64236/ru/)\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: ru\n"
@@ -75,8 +75,8 @@ msgid ""
 "Existing files and folders will be deleted if not selected. If both are "
 "chosen, they will be renamed."
 msgstr ""
-"Невыбранные существующие файлы и папки будут удалены. Если выбрать и то, и "
-"другое, они будут переименованы."
+"Невыбранные существующие файлы и папки будут удалены. Если выбрать оба "
+"варианта, они будут переименованы."
 
 msgid "Existing version"
 msgstr "Текущая версия"
@@ -97,10 +97,10 @@ msgid ""
 "Items with the same name already exist in {dirname}, select which to keep."
 msgstr ""
 "Объекты с такими же именами уже существуют в {dirname}. Выберите, какие "
-"сохранить."
+"оставить."
 
 msgid "Keep both"
-msgstr "Сохранить оба"
+msgstr "Оставить оба"
 
 msgid "Last modified date unknown"
 msgstr "Дата последнего изменения неизвестна"
@@ -130,10 +130,10 @@ msgid "Select all checkboxes"
 msgstr "Выбрать все"
 
 msgid "Select file to keep"
-msgstr "Выберите, какой из файлов сохранить"
+msgstr "Выберите файл, который нужно оставить"
 
 msgid "Select files to keep"
-msgstr "Выберите, какие файлы сохранить"
+msgstr "Выберите файлы, которые нужно оставить"
 
 msgid "Skip"
 msgstr "Пропустить"
