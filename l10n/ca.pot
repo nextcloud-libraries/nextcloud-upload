@@ -3,10 +3,11 @@
 # v v <e670006006@gmail.com>, 2025
 # Leandro Navarro <leandro@pangea.org>, 2025
 # Communia Coop, 2026
+# Andy Scherzinger <info@andy-scherzinger.de>, 2026
 # 
 msgid ""
 msgstr ""
-"Last-Translator: Communia Coop, 2026\n"
+"Last-Translator: Andy Scherzinger <info@andy-scherzinger.de>, 2026\n"
 "Language-Team: Catalan (https://app.transifex.com/nextcloud/teams/64236/ca/)\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: ca\n"
@@ -144,6 +145,14 @@ msgstr "Pujar"
 msgid "Upload files"
 msgstr "Puja els fitxers"
 
+msgid "Upload finished"
+msgstr "Pujada finalitzada"
+
+msgid "Upload finished: {count} file uploaded"
+msgid_plural "Upload finished: {count} files uploaded"
+msgstr[0] "Pujada finalitzada: {count} fitxer carregat"
+msgstr[1] "Pujada finalitzada: {count} fitxers carregats"
+
 msgid "Upload folders"
 msgstr "Pujar les carpetes"
 
@@ -159,15 +168,43 @@ msgstr "S'ha omès la pujada"
 msgid "Upload of \"{folder}\" has been skipped"
 msgstr "S'ha omès la pujada de \"{folder}\""
 
+msgid "Upload of \"{name}\" finished"
+msgstr "S'ha finalitzat la pujada de \"{name}\""
+
 msgid "Upload progress"
 msgstr "Procés de pujada"
 
+msgid "Upload progress: {progress}%"
+msgstr "Progrés de la pujada: {progress}%"
+
+msgid "Upload progress: {progress}%, total size {size}"
+msgstr "Progrés de la pujada: {progress}%, mida total {size}"
+
+msgid "Upload started"
+msgstr "S'ha iniciat la pujada"
+
+msgid "Upload started: {count} file"
+msgid_plural "Upload started: {count} files"
+msgstr[0] "S'ha iniciat la pujada: {count} fitxer"
+msgstr[1] "S'ha iniciat la pujada: {count} fitxers"
+
+msgid "Upload started: {count} file ({size})"
+msgid_plural "Upload started: {count} files ({size})"
+msgstr[0] "S'ha iniciat la pujada: {count} fitxer ({size})"
+msgstr[1] "S'ha iniciat la pujada: {count} fitxers ({size})"
+
+msgid "Upload started: {name}"
+msgstr "S'ha iniciat la pujada: {name}"
+
+msgid "Upload started: {name} ({size})"
+msgstr "S'ha iniciat la pujada: {name} ({size})"
+
 msgid ""
-"When a new folder is selected, any conflicting files within it will also be "
-"overwritten."
+"When a new folder is selected, any files within the existing folder will be "
+"overwritten, including non-conflicting files."
 msgstr ""
-"Quan se selecciona una nova carpeta, també es sobreescriuran els fitxers en "
-"conflicte dins d'ella."
+"Quan se selecciona una carpeta nova, se sobreescriuran tots els fitxers de "
+"la carpeta existent, inclosos els que no tenen conflictes."
 
 msgid ""
 "When a new folder is selected, the content is written into the existing "
