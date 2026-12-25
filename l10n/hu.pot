@@ -3,10 +3,11 @@
 # Gyuris Gellért <jobel@ujevangelizacio.hu>, 2024
 # János Schrempf <schrempf.janos@gmail.com>, 2025
 # Balázs Meskó <meskobalazs@mailbox.org>, 2026
+# Andy Scherzinger <info@andy-scherzinger.de>, 2026
 # 
 msgid ""
 msgstr ""
-"Last-Translator: Balázs Meskó <meskobalazs@mailbox.org>, 2026\n"
+"Last-Translator: Andy Scherzinger <info@andy-scherzinger.de>, 2026\n"
 "Language-Team: Hungarian (Hungary) (https://app.transifex.com/nextcloud/teams/64236/hu_HU/)\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: hu_HU\n"
@@ -21,16 +22,6 @@ msgstr "A(z) „{segment}” tiltott fájltípus."
 msgid "\"{segment}\" is not allowed inside a file or folder name."
 msgstr "A(z) „{segment}” nem engedélyezett fájl- vagy mappanévben."
 
-msgid "{count} file conflict"
-msgid_plural "{count} files conflict"
-msgstr[0] "{count} fájlütközés"
-msgstr[1] "{count} fájlütközés"
-
-msgid "{count} file conflict in {dirname}"
-msgid_plural "{count} file conflicts in {dirname}"
-msgstr[0] "{count} fájlütközés a mappában: {dirname}"
-msgstr[1] "{count} fájlütközés a mappában: {dirname}"
-
 msgid "{seconds} seconds left"
 msgid_plural "{seconds} seconds left"
 msgstr[0] "{seconds} másodperc van hátra"
@@ -42,6 +33,12 @@ msgstr "{time} van hátra"
 
 msgid "a few seconds left"
 msgstr "pár másodperc van hátra"
+
+msgid "All files"
+msgstr "Összes fájl"
+
+msgid "An item with the same name already exists in {dirname}."
+msgstr "Már létezik ilyen nevű elem itt: {dirname}."
 
 msgid "assembling"
 msgstr "összeállítás"
@@ -64,6 +61,16 @@ msgstr "Új létrehozása"
 msgid "estimating time left"
 msgstr "hátralévő idő becslése"
 
+msgid "Existing files"
+msgstr "Meglévő fájlok"
+
+msgid ""
+"Existing files and folders will be deleted if not selected. If both are "
+"chosen, they will be renamed."
+msgstr ""
+"A meglévő fájlok és mappák törlődnek, ha nincsenek kiválasztva. Ha mindkettő"
+" ki van választva, átnevezésre kerülnek."
+
 msgid "Existing version"
 msgstr "Jelenlegi verzió"
 
@@ -76,14 +83,17 @@ msgstr "Nem sikerült feltölteni a fájlt"
 msgid "Filenames must not end with \"{segment}\"."
 msgstr "Fájlnevek nem végződhetnek erre: „{segment}”."
 
-msgid ""
-"If you select both versions, the incoming file will have a number added to "
-"its name."
-msgstr ""
-"Ha mindkét verziót kiválasztja, a bejövő fájl neve egy számmal egészül ki."
-
 msgid "Invalid filename"
 msgstr "Érvénytelen fájlnév"
+
+msgid ""
+"Items with the same name already exist in {dirname}, select which to keep."
+msgstr ""
+"Már léteznek ilyen nevű elemek itt: {dirname}. Válassza ki, melyeket tartja "
+"meg."
+
+msgid "Keep both"
+msgstr "Mindkettő megtartása"
 
 msgid "Last modified date unknown"
 msgstr "Utolsó módosítás dátuma ismeretlen"
@@ -94,26 +104,29 @@ msgstr "Új"
 msgid "New filename"
 msgstr "Új fájlnév"
 
+msgid "New files"
+msgstr "Új fájlok"
+
 msgid "New version"
 msgstr "Új verzió"
 
 msgid "paused"
 msgstr "szüneteltetve"
 
-msgid "Preview image"
-msgstr "Kép előnézete"
-
 msgid "Rename"
 msgstr "Átnevezés"
+
+msgid "Replace"
+msgstr "Csere"
 
 msgid "Select all checkboxes"
 msgstr "Összes jelölőnégyzet kijelölése"
 
-msgid "Select all existing files"
-msgstr "Összes jelenlegi fájl kijelölése"
+msgid "Select file to keep"
+msgstr "Válassza ki a megtartandó fájlt"
 
-msgid "Select all new files"
-msgstr "Összes új fájl kijelölése"
+msgid "Select files to keep"
+msgstr "Válassza ki a megtartandó fájlokat"
 
 msgid "Skip"
 msgstr "Kihagyás"
@@ -123,9 +136,6 @@ msgid_plural "Skip {count} files"
 msgstr[0] "{count} fájl kihagyása"
 msgstr[1] "{count} fájl kihagyása"
 
-msgid "Skip this file"
-msgstr "Ezen fájl kihagyása"
-
 msgid "Unknown size"
 msgstr "Ismeretlen méret"
 
@@ -134,6 +144,14 @@ msgstr "Feltöltés"
 
 msgid "Upload files"
 msgstr "Fájlok feltöltése"
+
+msgid "Upload finished"
+msgstr "A feltöltés befejeződött"
+
+msgid "Upload finished: {count} file uploaded"
+msgid_plural "Upload finished: {count} files uploaded"
+msgstr[0] "A feltöltés befejeződött: {count} fájl feltöltve"
+msgstr[1] "A feltöltés befejeződött: {count} fájl feltöltve"
 
 msgid "Upload folders"
 msgstr "Mappák feltöltése"
@@ -150,25 +168,50 @@ msgstr "A feltöltés át lett ugorva"
 msgid "Upload of \"{folder}\" has been skipped"
 msgstr "A(z) „{folder}” feltöltése át lett ugorva"
 
+msgid "Upload of \"{name}\" finished"
+msgstr "A(z) „{name}” feltöltése befejeződött"
+
 msgid "Upload progress"
 msgstr "Feltöltési folyamat"
 
-msgid ""
-"When an incoming folder is selected, any conflicting files within it will "
-"also be overwritten."
-msgstr ""
-"Ha egy bejövő mappa van kijelölve, a mappában lévő ütköző fájlok is felül "
-"lesznek írva."
+msgid "Upload progress: {progress}%"
+msgstr "Feltöltési folyamat: {progress}%"
+
+msgid "Upload progress: {progress}%, total size {size}"
+msgstr "Feltöltési folyamat: {progress}%, teljes méret: {size}"
+
+msgid "Upload started"
+msgstr "A feltöltés elkezdődött"
+
+msgid "Upload started: {count} file"
+msgid_plural "Upload started: {count} files"
+msgstr[0] "A feltöltés elkezdődött: {count} fájl"
+msgstr[1] "A feltöltés elkezdődött: {count} fájl"
+
+msgid "Upload started: {count} file ({size})"
+msgid_plural "Upload started: {count} files ({size})"
+msgstr[0] "A feltöltés elkezdődött: {count} fájl ({size})"
+msgstr[1] "A feltöltés elkezdődött: {count} fájl ({size})"
+
+msgid "Upload started: {name}"
+msgstr "A feltöltés elkezdődött: {name}"
+
+msgid "Upload started: {name} ({size})"
+msgstr "A feltöltés elkezdődött: {name} ({size})"
 
 msgid ""
-"When an incoming folder is selected, the content is written into the "
-"existing folder and a recursive conflict resolution is performed."
+"When a new folder is selected, any files within the existing folder will be "
+"overwritten, including non-conflicting files."
 msgstr ""
-"Ha egy bejövő mappa van kijelölve, akkor a tartalom a meglévő mappába lesz "
-"írva, és rekurzív ütközéskezelés lesz végezve."
+"Új mappa kiválasztásakor a meglévő mappában lévő összes fájl felülíródik, a "
+"nem ütköző fájlokat is beleértve."
 
-msgid "Which files do you want to keep?"
-msgstr "Mely fájlokat akarja megtartani?"
+msgid ""
+"When a new folder is selected, the content is written into the existing "
+"folder and a recursive conflict resolution is performed."
+msgstr ""
+"Új mappa kiválasztásakor a tartalom a meglévő mappába íródik, és az "
+"ütközések rekurzívan lesznek feloldva."
 
 msgid ""
 "You can either rename the file, skip this file or cancel the whole "
