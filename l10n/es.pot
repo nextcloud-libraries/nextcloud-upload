@@ -1,12 +1,12 @@
-# 
 # Translators:
 # Joas Schilling, 2024
 # FranciscoFJ <dev-ooo@satel-sa.com>, 2024
 # Julio C. Ortega, 2025
+# Andy Scherzinger <info@andy-scherzinger.de>, 2026
 # 
 msgid ""
 msgstr ""
-"Last-Translator: Julio C. Ortega, 2025\n"
+"Last-Translator: Andy Scherzinger <info@andy-scherzinger.de>, 2026\n"
 "Language-Team: Spanish (https://app.transifex.com/nextcloud/teams/64236/es/)\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: es\n"
@@ -22,18 +22,6 @@ msgid "\"{segment}\" is not allowed inside a file or folder name."
 msgstr ""
 "\"{segment}\" no está permitido dentro del nombre de un archivo o carpeta."
 
-msgid "{count} file conflict"
-msgid_plural "{count} files conflict"
-msgstr[0] "{count} conflicto de archivo"
-msgstr[1] "{count} conflictos de archivo"
-msgstr[2] "{count} conflictos de archivo"
-
-msgid "{count} file conflict in {dirname}"
-msgid_plural "{count} file conflicts in {dirname}"
-msgstr[0] "{count} conflicto de archivo en {dirname}"
-msgstr[1] "{count} conflictos de archivo en {dirname}"
-msgstr[2] "{count} conflictos de archivo en {dirname}"
-
 msgid "{seconds} seconds left"
 msgid_plural "{seconds} seconds left"
 msgstr[0] "queda {seconds} segundo"
@@ -46,6 +34,12 @@ msgstr "{time} restante"
 
 msgid "a few seconds left"
 msgstr "quedan unos segundos"
+
+msgid "All files"
+msgstr "Todos los archivos"
+
+msgid "An item with the same name already exists in {dirname}."
+msgstr "Ya existe un elemento con el mismo nombre en {dirname}."
 
 msgid "assembling"
 msgstr "ensamblando"
@@ -68,6 +62,16 @@ msgstr "Crear nuevo"
 msgid "estimating time left"
 msgstr "estimando tiempo restante"
 
+msgid "Existing files"
+msgstr "Archivos existentes"
+
+msgid ""
+"Existing files and folders will be deleted if not selected. If both are "
+"chosen, they will be renamed."
+msgstr ""
+"Los archivos y carpetas existentes se eliminarán si no se seleccionan. Si se"
+" eligen ambos, se les cambiará el nombre."
+
 msgid "Existing version"
 msgstr "Versión existente"
 
@@ -80,15 +84,17 @@ msgstr "Fallo al cargar el archivo"
 msgid "Filenames must not end with \"{segment}\"."
 msgstr "Los nombres de archivo no deben terminar en \"{segment}\"."
 
-msgid ""
-"If you select both versions, the incoming file will have a number added to "
-"its name."
-msgstr ""
-"Si selecciona ambas versionas, el archivo entrante le será agregado un "
-"número a su nombre."
-
 msgid "Invalid filename"
 msgstr "Nombre de archivo inválido"
+
+msgid ""
+"Items with the same name already exist in {dirname}, select which to keep."
+msgstr ""
+"Ya existen elementos con el mismo nombre en {dirname}; seleccione cuáles "
+"desea conservar."
+
+msgid "Keep both"
+msgstr "Conservar ambos"
 
 msgid "Last modified date unknown"
 msgstr "Última fecha de modificación desconocida"
@@ -99,26 +105,29 @@ msgstr "Nuevo"
 msgid "New filename"
 msgstr "Nuevo nombre de archivo"
 
+msgid "New files"
+msgstr "Archivos nuevos"
+
 msgid "New version"
 msgstr "Nueva versión"
 
 msgid "paused"
 msgstr "pausado"
 
-msgid "Preview image"
-msgstr "Previsualizar imagen"
-
 msgid "Rename"
 msgstr "Renombrar"
+
+msgid "Replace"
+msgstr "Reemplazar"
 
 msgid "Select all checkboxes"
 msgstr "Seleccionar todas las casillas de verificación"
 
-msgid "Select all existing files"
-msgstr "Seleccionar todos los archivos existentes"
+msgid "Select file to keep"
+msgstr "Seleccione el archivo que desea conservar"
 
-msgid "Select all new files"
-msgstr "Seleccionar todos los archivos nuevos"
+msgid "Select files to keep"
+msgstr "Seleccione los archivos que desea conservar"
 
 msgid "Skip"
 msgstr "Saltar"
@@ -129,9 +138,6 @@ msgstr[0] "Omitir {count} archivo"
 msgstr[1] "Omitir {count} archivos"
 msgstr[2] "Omitir {count} archivos"
 
-msgid "Skip this file"
-msgstr "Omitir este archivo"
-
 msgid "Unknown size"
 msgstr "Tamaño desconocido"
 
@@ -140,6 +146,15 @@ msgstr "Cargar"
 
 msgid "Upload files"
 msgstr "Subir archivos"
+
+msgid "Upload finished"
+msgstr "Subida finalizada"
+
+msgid "Upload finished: {count} file uploaded"
+msgid_plural "Upload finished: {count} files uploaded"
+msgstr[0] "Subida finalizada: {count} archivo subido"
+msgstr[1] "Subida finalizada: {count} archivos subidos"
+msgstr[2] "Subida finalizada: {count} archivos subidos"
 
 msgid "Upload folders"
 msgstr "Subir carpetas"
@@ -156,25 +171,52 @@ msgstr "La carga fue omitida"
 msgid "Upload of \"{folder}\" has been skipped"
 msgstr "La carga de \"{folder}\" ha sido omitida"
 
+msgid "Upload of \"{name}\" finished"
+msgstr "Subida de \"{name}\" finalizada"
+
 msgid "Upload progress"
 msgstr "Progreso de la subida"
 
-msgid ""
-"When an incoming folder is selected, any conflicting files within it will "
-"also be overwritten."
-msgstr ""
-"Cuando una carpeta entrante es seleccionada, cualquier de los archivos en "
-"conflictos también serán sobre-escritos."
+msgid "Upload progress: {progress}%"
+msgstr "Progreso de la subida: {progress}%"
+
+msgid "Upload progress: {progress}%, total size {size}"
+msgstr "Progreso de la subida: {progress}%, tamaño total {size}"
+
+msgid "Upload started"
+msgstr "Subida iniciada"
+
+msgid "Upload started: {count} file"
+msgid_plural "Upload started: {count} files"
+msgstr[0] "Subida iniciada: {count} archivo"
+msgstr[1] "Subida iniciada: {count} archivos"
+msgstr[2] "Subida iniciada: {count} archivos"
+
+msgid "Upload started: {count} file ({size})"
+msgid_plural "Upload started: {count} files ({size})"
+msgstr[0] "Subida iniciada: {count} archivo ({size})"
+msgstr[1] "Subida iniciada: {count} archivos ({size})"
+msgstr[2] "Subida iniciada: {count} archivos ({size})"
+
+msgid "Upload started: {name}"
+msgstr "Subida iniciada: {name}"
+
+msgid "Upload started: {name} ({size})"
+msgstr "Subida iniciada: {name} ({size})"
 
 msgid ""
-"When an incoming folder is selected, the content is written into the "
-"existing folder and a recursive conflict resolution is performed."
+"When a new folder is selected, any files within the existing folder will be "
+"overwritten, including non-conflicting files."
 msgstr ""
-"Cuando una carpeta entrante es seleccionada, el contenido es escrito en la "
-"carpeta existente y se realizará una resolución de conflictos recursiva."
+"Si se selecciona una carpeta nueva, se sobrescribirán todos los archivos de "
+"la carpeta existente, incluidos los que no están en conflicto."
 
-msgid "Which files do you want to keep?"
-msgstr "¿Qué archivos desea conservar?"
+msgid ""
+"When a new folder is selected, the content is written into the existing "
+"folder and a recursive conflict resolution is performed."
+msgstr ""
+"Si se selecciona una carpeta nueva, el contenido se escribe en la carpeta "
+"existente y se resuelven los conflictos de forma recursiva."
 
 msgid ""
 "You can either rename the file, skip this file or cancel the whole "
