@@ -1,12 +1,12 @@
-# 
 # Translators:
 # Joas Schilling, 2024
-# abu.s3ud, 2024
+# Faisal Alghamdi, 2024
 # Ali <alimahwer@yahoo.com>, 2025
+# Andy Scherzinger <info@andy-scherzinger.de>, 2026
 # 
 msgid ""
 msgstr ""
-"Last-Translator: Ali <alimahwer@yahoo.com>, 2025\n"
+"Last-Translator: Andy Scherzinger <info@andy-scherzinger.de>, 2026\n"
 "Language-Team: Arabic (https://app.transifex.com/nextcloud/teams/64236/ar/)\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: ar\n"
@@ -20,24 +20,6 @@ msgstr "\"{segment}\" هو نوع ممنوع أن يكون لملف."
 
 msgid "\"{segment}\" is not allowed inside a file or folder name."
 msgstr "\"{segment}\" هو غير مسموح به في اسم ملف أو مجلد."
-
-msgid "{count} file conflict"
-msgid_plural "{count} files conflict"
-msgstr[0] "{count} ملف متعارض"
-msgstr[1] "{count} ملف متعارض"
-msgstr[2] "{count} ملفان متعارضان"
-msgstr[3] "{count} ملف متعارض"
-msgstr[4] "{count} ملفات متعارضة"
-msgstr[5] "{count} ملفات متعارضة"
-
-msgid "{count} file conflict in {dirname}"
-msgid_plural "{count} file conflicts in {dirname}"
-msgstr[0] "{count} ملف متعارض في {dirname}"
-msgstr[1] "{count} ملف متعارض في {dirname}"
-msgstr[2] "{count} ملفان متعارضان في {dirname}"
-msgstr[3] "{count} ملف متعارض في {dirname}"
-msgstr[4] "{count} ملفات متعارضة في {dirname}"
-msgstr[5] "{count} ملفات متعارضة في {dirname}"
 
 msgid "{seconds} seconds left"
 msgid_plural "{seconds} seconds left"
@@ -54,6 +36,12 @@ msgstr "{time} متبقية"
 
 msgid "a few seconds left"
 msgstr "بضع ثوانٍ متبقية"
+
+msgid "All files"
+msgstr "كل الملفات"
+
+msgid "An item with the same name already exists in {dirname}."
+msgstr "يوجد عنصر بالاسم نفسه في {dirname}."
 
 msgid "assembling"
 msgstr "تجميع"
@@ -76,6 +64,16 @@ msgstr "إنشاء جديد"
 msgid "estimating time left"
 msgstr "تقدير الوقت المتبقي"
 
+msgid "Existing files"
+msgstr "الملفات الموجودة"
+
+msgid ""
+"Existing files and folders will be deleted if not selected. If both are "
+"chosen, they will be renamed."
+msgstr ""
+"سيتم حذف الملفات والمجلدات الموجودة إذا لم يتم تحديدها. إذا تم اختيار "
+"كليهما، فستتم إعادة تسميتهما."
+
 msgid "Existing version"
 msgstr "الإصدار الحالي"
 
@@ -88,14 +86,15 @@ msgstr "تعذّر رفع الملف"
 msgid "Filenames must not end with \"{segment}\"."
 msgstr "غير مسموح ان ينتهي اسم الملف بـ \"{segment}\"."
 
-msgid ""
-"If you select both versions, the incoming file will have a number added to "
-"its name."
-msgstr ""
-"إذا اخترت الاحتفاظ بالنسختين فسيتم إلحاق رقم عداد آخر اسم الملف الوارد."
-
 msgid "Invalid filename"
 msgstr "اسم ملف غير صحيح"
+
+msgid ""
+"Items with the same name already exist in {dirname}, select which to keep."
+msgstr "توجد عناصر بالاسم نفسه في {dirname}، اختر ما تريد الاحتفاظ به."
+
+msgid "Keep both"
+msgstr "الاحتفاظ بكليهما"
 
 msgid "Last modified date unknown"
 msgstr "تاريخ آخر تعديل غير معروف"
@@ -106,38 +105,41 @@ msgstr "جديد"
 msgid "New filename"
 msgstr "اسم ملف جديد"
 
+msgid "New files"
+msgstr "الملفات الجديدة"
+
 msgid "New version"
 msgstr "نسخة جديدة"
 
 msgid "paused"
 msgstr "مُجمَّد"
 
-msgid "Preview image"
-msgstr "معاينة الصورة"
-
 msgid "Rename"
 msgstr "تغيير التسمية"
+
+msgid "Replace"
+msgstr "استبدال"
 
 msgid "Select all checkboxes"
 msgstr "حدِّد كل صناديق الخيارات"
 
-msgid "Select all existing files"
-msgstr "حدِّد كل الملفات الموجودة"
+msgid "Select file to keep"
+msgstr "اختر الملف المراد الاحتفاظ به"
 
-msgid "Select all new files"
-msgstr "حدِّد كل الملفات الجديدة"
+msgid "Select files to keep"
+msgstr "اختر الملفات المراد الاحتفاظ بها"
 
 msgid "Skip"
 msgstr "تخطِّي"
 
-msgid "Skip this file"
+msgid "Skip {count} file"
 msgid_plural "Skip {count} files"
-msgstr[0] "تخطَّ {count} ملف"
-msgstr[1] "تخطَّ {count} ملف"
-msgstr[2] "تخطَّ {count} ملف"
-msgstr[3] "تخطَّ {count} ملف"
-msgstr[4] "تخطَّ {count} ملف"
-msgstr[5] "تخطَّ {count} ملف"
+msgstr[0] "تخطي {count} ملف"
+msgstr[1] "تخطي {count} ملف"
+msgstr[2] "تخطي {count} ملفين"
+msgstr[3] "تخطي {count} ملفات"
+msgstr[4] "تخطي {count} ملفًا"
+msgstr[5] "تخطي {count} ملف"
 
 msgid "Unknown size"
 msgstr "حجم غير معلوم"
@@ -147,6 +149,18 @@ msgstr "رفع الملفات"
 
 msgid "Upload files"
 msgstr "رفع ملفات"
+
+msgid "Upload finished"
+msgstr "اكتمل الرفع"
+
+msgid "Upload finished: {count} file uploaded"
+msgid_plural "Upload finished: {count} files uploaded"
+msgstr[0] "اكتمل الرفع: تم رفع {count} ملف"
+msgstr[1] "اكتمل الرفع: تم رفع {count} ملف"
+msgstr[2] "اكتمل الرفع: تم رفع {count} ملفين"
+msgstr[3] "اكتمل الرفع: تم رفع {count} ملفات"
+msgstr[4] "اكتمل الرفع: تم رفع {count} ملفًا"
+msgstr[5] "اكتمل الرفع: تم رفع {count} ملف"
 
 msgid "Upload folders"
 msgstr "رفع مجلدات"
@@ -163,23 +177,58 @@ msgstr "تمّ تجاوز الرفع"
 msgid "Upload of \"{folder}\" has been skipped"
 msgstr "رفع \"{folder}\" تمّ تجاوزه"
 
+msgid "Upload of \"{name}\" finished"
+msgstr "اكتمل رفع \"{name}\""
+
 msgid "Upload progress"
 msgstr "تقدُّم الرفع "
 
-msgid ""
-"When an incoming folder is selected, any conflicting files within it will "
-"also be overwritten."
-msgstr "عند تحديد مجلد وارد، أي ملفات متعارضة بداخله ستتم الكتابة فوقها."
+msgid "Upload progress: {progress}%"
+msgstr "تقدُّم الرفع: {progress}%"
+
+msgid "Upload progress: {progress}%, total size {size}"
+msgstr "تقدُّم الرفع: {progress}%، الحجم الإجمالي {size}"
+
+msgid "Upload started"
+msgstr "بدأ الرفع"
+
+msgid "Upload started: {count} file"
+msgid_plural "Upload started: {count} files"
+msgstr[0] "بدأ الرفع: {count} ملف"
+msgstr[1] "بدأ الرفع: {count} ملف"
+msgstr[2] "بدأ الرفع: {count} ملفين"
+msgstr[3] "بدأ الرفع: {count} ملفات"
+msgstr[4] "بدأ الرفع: {count} ملفًا"
+msgstr[5] "بدأ الرفع: {count} ملف"
+
+msgid "Upload started: {count} file ({size})"
+msgid_plural "Upload started: {count} files ({size})"
+msgstr[0] "بدأ الرفع: {count} ملف ({size})"
+msgstr[1] "بدأ الرفع: {count} ملف ({size})"
+msgstr[2] "بدأ الرفع: {count} ملفين ({size})"
+msgstr[3] "بدأ الرفع: {count} ملفات ({size})"
+msgstr[4] "بدأ الرفع: {count} ملفًا ({size})"
+msgstr[5] "بدأ الرفع: {count} ملف ({size})"
+
+msgid "Upload started: {name}"
+msgstr "بدأ الرفع: {name}"
+
+msgid "Upload started: {name} ({size})"
+msgstr "بدأ الرفع: {name} ({size})"
 
 msgid ""
-"When an incoming folder is selected, the content is written into the "
-"existing folder and a recursive conflict resolution is performed."
+"When a new folder is selected, any files within the existing folder will be "
+"overwritten, including non-conflicting files."
 msgstr ""
-"عند تحديد مجلد وارد، ستتم كتابة المحتوى في المجلد الموجود و سيتم تنفيذ حل "
-"التعارض بشكل تعاوُدي."
+"عند تحديد مجلد جديد، ستتم الكتابة فوق أي ملفات داخل المجلد الموجود، بما فيها"
+" الملفات غير المتعارضة."
 
-msgid "Which files do you want to keep?"
-msgstr "أيُّ الملفات ترغب في الإبقاء عليها؟"
+msgid ""
+"When a new folder is selected, the content is written into the existing "
+"folder and a recursive conflict resolution is performed."
+msgstr ""
+"عند تحديد مجلد جديد، تتم كتابة المحتوى في المجلد الموجود ويتم حل التعارضات "
+"بشكل متكرر."
 
 msgid ""
 "You can either rename the file, skip this file or cancel the whole "
