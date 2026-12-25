@@ -1,12 +1,12 @@
-# 
 # Translators:
 # Joas Schilling, 2024
 # reza reza <forghan89@yahoo.com>, 2024
 # Alireza Rashidi, 2025
+# Andy Scherzinger <info@andy-scherzinger.de>, 2026
 # 
 msgid ""
 msgstr ""
-"Last-Translator: Alireza Rashidi, 2025\n"
+"Last-Translator: Andy Scherzinger <info@andy-scherzinger.de>, 2026\n"
 "Language-Team: Persian (https://app.transifex.com/nextcloud/teams/64236/fa/)\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: fa\n"
@@ -21,16 +21,6 @@ msgstr "{segment} یک نوع فایل ممنوعه است."
 msgid "\"{segment}\" is not allowed inside a file or folder name."
 msgstr "{segment} داخل نام فایل یا پوشه مجاز نیست."
 
-msgid "{count} file conflict"
-msgid_plural "{count} files conflict"
-msgstr[0] "{count} تداخل فایل"
-msgstr[1] "{count} تداخل فایل‌ها"
-
-msgid "{count} file conflict in {dirname}"
-msgid_plural "{count} file conflicts in {dirname}"
-msgstr[0] "{count} پرونده با {dirname} ناسازگاری داشت"
-msgstr[1] "{count} پرونده با {dirname} ناسازگاری داشت"
-
 msgid "{seconds} seconds left"
 msgid_plural "{seconds} seconds left"
 msgstr[0] "{seconds} ثانیه مانده"
@@ -42,6 +32,12 @@ msgstr "{time} باقی مانده"
 
 msgid "a few seconds left"
 msgstr "چند ثانیه مانده"
+
+msgid "All files"
+msgstr "همه فایل‌ها"
+
+msgid "An item with the same name already exists in {dirname}."
+msgstr "آیتمی با همان نام در {dirname} وجود دارد."
 
 msgid "assembling"
 msgstr "سرهم کردن"
@@ -64,6 +60,16 @@ msgstr "ساخت جدید"
 msgid "estimating time left"
 msgstr "تخمین زمان باقی مانده"
 
+msgid "Existing files"
+msgstr "فایل‌های موجود"
+
+msgid ""
+"Existing files and folders will be deleted if not selected. If both are "
+"chosen, they will be renamed."
+msgstr ""
+"در صورت عدم انتخاب، فایل‌ها و پوشه‌های موجود پاک خواهد شد. اگر هر دو انتخاب "
+"شوند، نام آن‌ها بازنویسی خواهد شد."
+
 msgid "Existing version"
 msgstr "نگارش موجود"
 
@@ -76,14 +82,17 @@ msgstr "نتوانست پرونده را بارگذاری کند"
 msgid "Filenames must not end with \"{segment}\"."
 msgstr "نام پرونده نباید با {segment} پایان یابد."
 
-msgid ""
-"If you select both versions, the incoming file will have a number added to "
-"its name."
-msgstr ""
-"اگر هر دو نسخه را انتخاب کنید، یک عدد به نام پرونده ورودی اضافه خواهد شد."
-
 msgid "Invalid filename"
 msgstr "نام پرونده نامعتبر"
+
+msgid ""
+"Items with the same name already exist in {dirname}, select which to keep."
+msgstr ""
+"آیتم‌هایی با همان نام از قبل در {dirname} موجود است. انتخاب کنید کدامیک نگه "
+"داشته شود."
+
+msgid "Keep both"
+msgstr "هر دو را نگهدار"
 
 msgid "Last modified date unknown"
 msgstr "آخرین تاریخ تغییر نامشخص"
@@ -94,33 +103,36 @@ msgstr "جدید"
 msgid "New filename"
 msgstr "نام فایل جدید"
 
+msgid "New files"
+msgstr "فایل‌های جدید"
+
 msgid "New version"
 msgstr "نسخه جدید"
 
 msgid "paused"
 msgstr "مکث کردن"
 
-msgid "Preview image"
-msgstr "پیش نمایش تصویر"
-
 msgid "Rename"
 msgstr "تغییر نام"
+
+msgid "Replace"
+msgstr "جایگزینی"
 
 msgid "Select all checkboxes"
 msgstr "انتخاب همه چک‌باکس‌ها"
 
-msgid "Select all existing files"
-msgstr "انتخاب همه فایل‌های موجود"
+msgid "Select file to keep"
+msgstr "فایل را برای نگهداری انتخاب کنید"
 
-msgid "Select all new files"
-msgstr "انتخاب همه فایل‌های جدید"
+msgid "Select files to keep"
+msgstr "فایل‌ها را برای نگهداری انتخاب کنید"
 
 msgid "Skip"
 msgstr "رد شدن"
 
-msgid "Skip this file"
+msgid "Skip {count} file"
 msgid_plural "Skip {count} files"
-msgstr[0] "رد شدن از "
+msgstr[0] "رد شدن از {count} فایل"
 msgstr[1] "رد شدن از {count} فایل"
 
 msgid "Unknown size"
@@ -131,6 +143,14 @@ msgstr "بارگذاری"
 
 msgid "Upload files"
 msgstr "بارگذاری پرونده‌ها"
+
+msgid "Upload finished"
+msgstr "بارگذاری به پایان رسید"
+
+msgid "Upload finished: {count} file uploaded"
+msgid_plural "Upload finished: {count} files uploaded"
+msgstr[0] "بارگذاری به پایان رسید: {count} فایل بارگذاری شد"
+msgstr[1] "بارگذاری به پایان رسید: {count} فایل بارگذاری شد"
 
 msgid "Upload folders"
 msgstr "بارگذاری پوشه‌ها"
@@ -147,25 +167,50 @@ msgstr "بارگذاری نادیده گرفته شده است"
 msgid "Upload of \"{folder}\" has been skipped"
 msgstr "بارگذاری {folder} نادیده گرفته شده است"
 
+msgid "Upload of \"{name}\" finished"
+msgstr "بارگذاری \"{name}\" به پایان رسید"
+
 msgid "Upload progress"
 msgstr "روند بارگذاری"
 
-msgid ""
-"When an incoming folder is selected, any conflicting files within it will "
-"also be overwritten."
-msgstr ""
-"هنگامی که یک پوشه ورودی انتخاب می‌شود، هر فایل متناقضی در آن نیز بازنویسی "
-"می‌شود."
+msgid "Upload progress: {progress}%"
+msgstr "پیشرفت بارگذاری: {progress}%"
+
+msgid "Upload progress: {progress}%, total size {size}"
+msgstr "پیشرفت بارگذاری: {progress}%، اندازه کل {size}"
+
+msgid "Upload started"
+msgstr "بارگذاری آغاز شد"
+
+msgid "Upload started: {count} file"
+msgid_plural "Upload started: {count} files"
+msgstr[0] "بارگذاری آغاز شد: {count} فایل"
+msgstr[1] "بارگذاری آغاز شد: {count} فایل"
+
+msgid "Upload started: {count} file ({size})"
+msgid_plural "Upload started: {count} files ({size})"
+msgstr[0] "بارگذاری آغاز شد: {count} فایل ({size})"
+msgstr[1] "بارگذاری آغاز شد: {count} فایل ({size})"
+
+msgid "Upload started: {name}"
+msgstr "بارگذاری آغاز شد: {name}"
+
+msgid "Upload started: {name} ({size})"
+msgstr "بارگذاری آغاز شد: {name} ({size})"
 
 msgid ""
-"When an incoming folder is selected, the content is written into the "
-"existing folder and a recursive conflict resolution is performed."
+"When a new folder is selected, any files within the existing folder will be "
+"overwritten, including non-conflicting files."
 msgstr ""
-"هنگامی که یک پوشه دریافتی انتخاب می شود ، محتوا در پوشه موجود نوشته می شود و"
-" حل ناسازگاری بازگشتی انجام می شود."
+"در صورت انتخاب پوشه جدید، همه فایل‌های درون پوشه موجود بازنویسی خواهند شد، "
+"از جمله فایل‌های بدون تعارض."
 
-msgid "Which files do you want to keep?"
-msgstr "کدام پرونده‌ها را می‌خواهید نگه دارید؟"
+msgid ""
+"When a new folder is selected, the content is written into the existing "
+"folder and a recursive conflict resolution is performed."
+msgstr ""
+"در صورت انتخاب پوشه جدید، محتوا در پوشه موجود نوشته می‌شود و حل تعارض "
+"به‌صورت بازگشتی انجام می‌شود."
 
 msgid ""
 "You can either rename the file, skip this file or cancel the whole "
