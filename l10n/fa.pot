@@ -43,13 +43,13 @@ msgid "assembling"
 msgstr "سرهم کردن"
 
 msgid "Cancel"
-msgstr "رد کردن"
+msgstr "لغو"
 
 msgid "Cancel the entire operation"
-msgstr "رد کردن کل عملیات"
+msgstr "لغو کل عملیات"
 
 msgid "Cancel uploads"
-msgstr "رد کردن بارگذاری"
+msgstr "لغو بارگذاری‌ها"
 
 msgid "Continue"
 msgstr "ادامه"
@@ -110,7 +110,7 @@ msgid "New version"
 msgstr "نسخه جدید"
 
 msgid "paused"
-msgstr "مکث کردن"
+msgstr "متوقف شده"
 
 msgid "Rename"
 msgstr "تغییر نام"
