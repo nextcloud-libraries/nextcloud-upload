@@ -1,11 +1,11 @@
-# 
 # Translators:
 # Joas Schilling, 2024
 # Иван Пешић, 2025
+# Andy Scherzinger <info@andy-scherzinger.de>, 2026
 # 
 msgid ""
 msgstr ""
-"Last-Translator: Иван Пешић, 2025\n"
+"Last-Translator: Andy Scherzinger <info@andy-scherzinger.de>, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/nextcloud/teams/64236/sr/)\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: sr\n"
@@ -20,18 +20,6 @@ msgstr "„{segment}” је забрањен тип фајла."
 msgid "\"{segment}\" is not allowed inside a file or folder name."
 msgstr "„{segment}” није дозвољено унутар имена фајла или фолдера."
 
-msgid "{count} file conflict"
-msgid_plural "{count} files conflict"
-msgstr[0] "{count} фајл конфликт"
-msgstr[1] "{count} фајл конфликта"
-msgstr[2] "{count} фајл конфликта"
-
-msgid "{count} file conflict in {dirname}"
-msgid_plural "{count} file conflicts in {dirname}"
-msgstr[0] "{count} фајл конфликт у {dirname}"
-msgstr[1] "{count} фајл конфликта у {dirname}"
-msgstr[2] "{count} фајл конфликта у {dirname}"
-
 msgid "{seconds} seconds left"
 msgid_plural "{seconds} seconds left"
 msgstr[0] "преостало је {seconds} секунда"
@@ -44,6 +32,12 @@ msgstr "{time} преостало"
 
 msgid "a few seconds left"
 msgstr "преостало је неколико секунди"
+
+msgid "All files"
+msgstr "Сви фајлови"
+
+msgid "An item with the same name already exists in {dirname}."
+msgstr "Ставка са истим именом већ постоји у {dirname}."
 
 msgid "assembling"
 msgstr "састављање"
@@ -66,6 +60,16 @@ msgstr "Креирај ново"
 msgid "estimating time left"
 msgstr "процена преосталог времена"
 
+msgid "Existing files"
+msgstr "Постојећи фајлови"
+
+msgid ""
+"Existing files and folders will be deleted if not selected. If both are "
+"chosen, they will be renamed."
+msgstr ""
+"Постојећи фајлови и фолдери ће бити обрисани ако се не изаберу. Ако се "
+"изаберу оба, биће им промењено име."
+
 msgid "Existing version"
 msgstr "Постојећа верзија"
 
@@ -78,13 +82,17 @@ msgstr "Није успело отпремање фајла"
 msgid "Filenames must not end with \"{segment}\"."
 msgstr "Имена фајлова не смеју да се завршавају на „{segment}”."
 
-msgid ""
-"If you select both versions, the incoming file will have a number added to "
-"its name."
-msgstr "Ако изаберете обе верзије, на име долазног фајла ће се додати број."
-
 msgid "Invalid filename"
 msgstr "Неисправно име фајла"
+
+msgid ""
+"Items with the same name already exist in {dirname}, select which to keep."
+msgstr ""
+"Ставке са истим именом већ постоје у {dirname}, изаберите које желите да "
+"задржите."
+
+msgid "Keep both"
+msgstr "Задржи оба"
 
 msgid "Last modified date unknown"
 msgstr "Није познат датум последње измене"
@@ -95,26 +103,29 @@ msgstr "Ново"
 msgid "New filename"
 msgstr "Ново име фајла"
 
+msgid "New files"
+msgstr "Нови фајлови"
+
 msgid "New version"
 msgstr "Нова верзија"
 
 msgid "paused"
 msgstr "паузирано"
 
-msgid "Preview image"
-msgstr "Слика прегледа"
-
 msgid "Rename"
 msgstr "Промени име"
+
+msgid "Replace"
+msgstr "Замени"
 
 msgid "Select all checkboxes"
 msgstr "Штиклирај сва поља за штиклирање"
 
-msgid "Select all existing files"
-msgstr "Изабери све постојеће фајлове"
+msgid "Select file to keep"
+msgstr "Изаберите фајл који желите да задржите"
 
-msgid "Select all new files"
-msgstr "Изабери све нове фајлове"
+msgid "Select files to keep"
+msgstr "Изаберите фајлове које желите да задржите"
 
 msgid "Skip"
 msgstr "Прескочи"
@@ -125,9 +136,6 @@ msgstr[0] "Прескочи {count} фајл"
 msgstr[1] "Прескочи {count} фајла"
 msgstr[2] "Прескочи {count} фајлова"
 
-msgid "Skip this file"
-msgstr "Прескочи овај фајл"
-
 msgid "Unknown size"
 msgstr "Непозната величина"
 
@@ -136,6 +144,15 @@ msgstr "Отпреми"
 
 msgid "Upload files"
 msgstr "Отпреми фајлове"
+
+msgid "Upload finished"
+msgstr "Отпремање је завршено"
+
+msgid "Upload finished: {count} file uploaded"
+msgid_plural "Upload finished: {count} files uploaded"
+msgstr[0] "Отпремање је завршено: отпремљен је {count} фајл"
+msgstr[1] "Отпремање је завршено: отпремљена су {count} фајла"
+msgstr[2] "Отпремање је завршено: отпремљено је {count} фајлова"
 
 msgid "Upload folders"
 msgstr "Отпреми фолдере"
@@ -152,25 +169,52 @@ msgstr "Отпремање је прескочено"
 msgid "Upload of \"{folder}\" has been skipped"
 msgstr "Отпремање „{folder}”је прескочено"
 
+msgid "Upload of \"{name}\" finished"
+msgstr "Отпремање „{name}” је завршено"
+
 msgid "Upload progress"
 msgstr "Напредак отпремања"
 
-msgid ""
-"When an incoming folder is selected, any conflicting files within it will "
-"also be overwritten."
-msgstr ""
-"Када се изабере долазни фолдер, сва имена фајлова са конфликтом унутар њега "
-"ће се такође преписати."
+msgid "Upload progress: {progress}%"
+msgstr "Напредак отпремања: {progress}%"
+
+msgid "Upload progress: {progress}%, total size {size}"
+msgstr "Напредак отпремања: {progress}%, укупна величина {size}"
+
+msgid "Upload started"
+msgstr "Отпремање је започето"
+
+msgid "Upload started: {count} file"
+msgid_plural "Upload started: {count} files"
+msgstr[0] "Отпремање је започето: {count} фајл"
+msgstr[1] "Отпремање је започето: {count} фајла"
+msgstr[2] "Отпремање је започето: {count} фајлова"
+
+msgid "Upload started: {count} file ({size})"
+msgid_plural "Upload started: {count} files ({size})"
+msgstr[0] "Отпремање је започето: {count} фајл ({size})"
+msgstr[1] "Отпремање је започето: {count} фајла ({size})"
+msgstr[2] "Отпремање је започето: {count} фајлова ({size})"
+
+msgid "Upload started: {name}"
+msgstr "Отпремање је започето: {name}"
+
+msgid "Upload started: {name} ({size})"
+msgstr "Отпремање је започето: {name} ({size})"
 
 msgid ""
-"When an incoming folder is selected, the content is written into the "
-"existing folder and a recursive conflict resolution is performed."
+"When a new folder is selected, any files within the existing folder will be "
+"overwritten, including non-conflicting files."
 msgstr ""
-"Када се изабере долазни фолдер, садржај се уписује у постојећи фолдер и "
-"извршава се рекурзивно разрешавање конфликата."
+"Када се изабере нови фолдер, преписаће се сви фајлови у постојећем фолдеру, "
+"укључујући и оне који нису у сукобу."
 
-msgid "Which files do you want to keep?"
-msgstr "Које фајлове желите да задржите?"
+msgid ""
+"When a new folder is selected, the content is written into the existing "
+"folder and a recursive conflict resolution is performed."
+msgstr ""
+"Када се изабере нови фолдер, садржај се уписује у постојећи фолдер и врши се"
+" рекурзивно решавање сукоба."
 
 msgid ""
 "You can either rename the file, skip this file or cancel the whole "
