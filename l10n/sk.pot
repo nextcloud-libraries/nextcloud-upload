@@ -1,12 +1,12 @@
-# 
 # Translators:
 # Jozef Gaal <preklady@mayday.sk>, 2024
 # Linker Linker <linkermail@gmail.com>, 2024
 # Anton Krajcik <vawaver@gmail.com>, 2025
+# Andy Scherzinger <info@andy-scherzinger.de>, 2026
 # 
 msgid ""
 msgstr ""
-"Last-Translator: Anton Krajcik <vawaver@gmail.com>, 2025\n"
+"Last-Translator: Andy Scherzinger <info@andy-scherzinger.de>, 2026\n"
 "Language-Team: Slovak (Slovakia) (https://app.transifex.com/nextcloud/teams/64236/sk_SK/)\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: sk_SK\n"
@@ -21,20 +21,6 @@ msgstr "\"{segment}\" je zákazaný typ súboru."
 msgid "\"{segment}\" is not allowed inside a file or folder name."
 msgstr "\"{segment}“ je zakázané v názve súboru alebo adresára."
 
-msgid "{count} file conflict"
-msgid_plural "{count} files conflict"
-msgstr[0] "{count} súbor má konflikt"
-msgstr[1] "{count} súbory majú konflikt"
-msgstr[2] "{count} súborov má konflikt"
-msgstr[3] "{count} súborov má konflikt"
-
-msgid "{count} file conflict in {dirname}"
-msgid_plural "{count} file conflicts in {dirname}"
-msgstr[0] "{count} súborový konflikt v {dirname}"
-msgstr[1] "{count} súborové konflikty v {dirname}"
-msgstr[2] "{count} súborových konfliktov v {dirname}"
-msgstr[3] "{count} súborových konfliktov v {dirname}"
-
 msgid "{seconds} seconds left"
 msgid_plural "{seconds} seconds left"
 msgstr[0] "{seconds} sekunda zostáva"
@@ -48,6 +34,12 @@ msgstr "{time} zostáva"
 
 msgid "a few seconds left"
 msgstr "zostáva niekoľko sekúnd"
+
+msgid "All files"
+msgstr "Všetky súbory"
+
+msgid "An item with the same name already exists in {dirname}."
+msgstr "Položka s rovnakým názvom už existuje v {dirname}."
 
 msgid "assembling"
 msgstr "zhromažďovanie"
@@ -70,6 +62,16 @@ msgstr "Vytvoriť nové"
 msgid "estimating time left"
 msgstr "odhadovanie zostávajúceho času"
 
+msgid "Existing files"
+msgstr "Existujúce súbory"
+
+msgid ""
+"Existing files and folders will be deleted if not selected. If both are "
+"chosen, they will be renamed."
+msgstr ""
+"Existujúce súbory a priečinky budú odstránené, ak ich nevyberiete. Ak "
+"vyberiete obe verzie, budú premenované."
+
 msgid "Existing version"
 msgstr "Existujúca verzia"
 
@@ -82,14 +84,17 @@ msgstr "Nepodarilo sa nahrať súbor"
 msgid "Filenames must not end with \"{segment}\"."
 msgstr "Názvy súborov nesmú končiť znakom \"{segment}\"."
 
-msgid ""
-"If you select both versions, the incoming file will have a number added to "
-"its name."
-msgstr ""
-"Ak vyberiete obe verzie, k názvu prichádzajúceho súboru sa pridá číslo."
-
 msgid "Invalid filename"
 msgstr "Neplatný názov súboru"
+
+msgid ""
+"Items with the same name already exist in {dirname}, select which to keep."
+msgstr ""
+"Položky s rovnakým názvom už existujú v {dirname}, vyberte, ktoré chcete "
+"ponechať."
+
+msgid "Keep both"
+msgstr "Ponechať obe"
 
 msgid "Last modified date unknown"
 msgstr "Dátum poslednej úpravy neznámy"
@@ -100,26 +105,29 @@ msgstr "Nový"
 msgid "New filename"
 msgstr "Nový názov súboru"
 
+msgid "New files"
+msgstr "Nové súbory"
+
 msgid "New version"
 msgstr "Nová verzia"
 
 msgid "paused"
 msgstr "pozastavené"
 
-msgid "Preview image"
-msgstr "Náhľad obrázka"
-
 msgid "Rename"
 msgstr "Premenovať"
+
+msgid "Replace"
+msgstr "Nahradiť"
 
 msgid "Select all checkboxes"
 msgstr "Označiť všetky výberové políčka"
 
-msgid "Select all existing files"
-msgstr "Vybrať všetky existujúce súbory"
+msgid "Select file to keep"
+msgstr "Vyberte súbor, ktorý chcete ponechať"
 
-msgid "Select all new files"
-msgstr "Vybrať všetky nové súbory"
+msgid "Select files to keep"
+msgstr "Vyberte súbory, ktoré chcete ponechať"
 
 msgid "Skip"
 msgstr "Preskočiť"
@@ -131,9 +139,6 @@ msgstr[1] "Preskočiť {count} súborov"
 msgstr[2] "Preskočiť {count} súborov"
 msgstr[3] "Preskočiť {count} súbory"
 
-msgid "Skip this file"
-msgstr "Preskočiť tento súbor"
-
 msgid "Unknown size"
 msgstr "Neznáma veľkosť"
 
@@ -142,6 +147,16 @@ msgstr "Nahrať"
 
 msgid "Upload files"
 msgstr "Nahrať súbory"
+
+msgid "Upload finished"
+msgstr "Nahrávanie dokončené"
+
+msgid "Upload finished: {count} file uploaded"
+msgid_plural "Upload finished: {count} files uploaded"
+msgstr[0] "Nahrávanie dokončené: nahraný {count} súbor"
+msgstr[1] "Nahrávanie dokončené: nahrané {count} súbory"
+msgstr[2] "Nahrávanie dokončené: nahraných {count} súborov"
+msgstr[3] "Nahrávanie dokončené: nahraných {count} súborov"
 
 msgid "Upload folders"
 msgstr "Nahrať priečinky"
@@ -158,25 +173,54 @@ msgstr "Nahrávanie bolo preskočené"
 msgid "Upload of \"{folder}\" has been skipped"
 msgstr "Nahrávanie \"{folder}\" bolo preskočené"
 
+msgid "Upload of \"{name}\" finished"
+msgstr "Nahrávanie \"{name}\" dokončené"
+
 msgid "Upload progress"
 msgstr "Priebeh nahrávania"
 
-msgid ""
-"When an incoming folder is selected, any conflicting files within it will "
-"also be overwritten."
-msgstr ""
-"Keď je vybraný prichádzajúci priečinok, prepíšu sa aj všetky konfliktné "
-"súbory v ňom."
+msgid "Upload progress: {progress}%"
+msgstr "Priebeh nahrávania: {progress}%"
+
+msgid "Upload progress: {progress}%, total size {size}"
+msgstr "Priebeh nahrávania: {progress}%, celková veľkosť {size}"
+
+msgid "Upload started"
+msgstr "Nahrávanie spustené"
+
+msgid "Upload started: {count} file"
+msgid_plural "Upload started: {count} files"
+msgstr[0] "Nahrávanie spustené: {count} súbor"
+msgstr[1] "Nahrávanie spustené: {count} súbory"
+msgstr[2] "Nahrávanie spustené: {count} súborov"
+msgstr[3] "Nahrávanie spustené: {count} súborov"
+
+msgid "Upload started: {count} file ({size})"
+msgid_plural "Upload started: {count} files ({size})"
+msgstr[0] "Nahrávanie spustené: {count} súbor ({size})"
+msgstr[1] "Nahrávanie spustené: {count} súbory ({size})"
+msgstr[2] "Nahrávanie spustené: {count} súborov ({size})"
+msgstr[3] "Nahrávanie spustené: {count} súborov ({size})"
+
+msgid "Upload started: {name}"
+msgstr "Nahrávanie spustené: {name}"
+
+msgid "Upload started: {name} ({size})"
+msgstr "Nahrávanie spustené: {name} ({size})"
 
 msgid ""
-"When an incoming folder is selected, the content is written into the "
-"existing folder and a recursive conflict resolution is performed."
+"When a new folder is selected, any files within the existing folder will be "
+"overwritten, including non-conflicting files."
 msgstr ""
-"Po výbere prichádzajúceho priečinka sa obsah zapíše do existujúceho "
-"priečinka a vykoná sa rekurzívne riešenie konfliktov."
+"Ak vyberiete nový priečinok, prepíšu sa všetky súbory v existujúcom "
+"priečinku vrátane tých, ktoré nie sú v konflikte."
 
-msgid "Which files do you want to keep?"
-msgstr "Ktoré súbory chcete ponechať?"
+msgid ""
+"When a new folder is selected, the content is written into the existing "
+"folder and a recursive conflict resolution is performed."
+msgstr ""
+"Ak vyberiete nový priečinok, jeho obsah sa zapíše do existujúceho priečinka "
+"a vykoná sa rekurzívne riešenie konfliktov."
 
 msgid ""
 "You can either rename the file, skip this file or cancel the whole "
