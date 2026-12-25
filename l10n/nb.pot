@@ -1,11 +1,12 @@
-# 
 # Translators:
 # Joas Schilling, 2024
-# Roger Knutsen, 2024
+# 1f0d56b49d6f775142d0f535306394e7_ac9f756, 2024
+# Tore Aursand, 2025
+# Andy Scherzinger <info@andy-scherzinger.de>, 2026
 # 
 msgid ""
 msgstr ""
-"Last-Translator: Roger Knutsen, 2024\n"
+"Last-Translator: Andy Scherzinger <info@andy-scherzinger.de>, 2026\n"
 "Language-Team: Norwegian Bokmål (Norway) (https://app.transifex.com/nextcloud/teams/64236/nb_NO/)\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: nb_NO\n"
@@ -20,18 +21,10 @@ msgstr "\"{segment}\" er en forbudt filtype."
 msgid "\"{segment}\" is not allowed inside a file or folder name."
 msgstr "\"{segment}\" er ikke tillatt i et fil- eller mappenavn."
 
-msgid "{count} file conflict"
-msgid_plural "{count} files conflict"
-msgstr[0] "{count} file conflict"
-msgstr[1] "{count} filkonflikter"
-
-msgid "{count} file conflict in {dirname}"
-msgid_plural "{count} file conflicts in {dirname}"
-msgstr[0] "{count} file conflict in {dirname}"
-msgstr[1] "{count} filkonflikter i {dirname}"
-
 msgid "{seconds} seconds left"
-msgstr "{seconds} sekunder igjen"
+msgid_plural "{seconds} seconds left"
+msgstr[0] "{seconds} sekund igjen"
+msgstr[1] "{seconds} sekunder igjen"
 
 #. TRANSLATORS time has the format 00:00:00
 msgid "{time} left"
@@ -39,6 +32,15 @@ msgstr "{time} igjen"
 
 msgid "a few seconds left"
 msgstr "noen få sekunder igjen"
+
+msgid "All files"
+msgstr "Alle filer"
+
+msgid "An item with the same name already exists in {dirname}."
+msgstr "Et element med samme navn finnes allerede i {dirname}."
+
+msgid "assembling"
+msgstr "setter sammen"
 
 msgid "Cancel"
 msgstr "Avbryt"
@@ -58,21 +60,39 @@ msgstr "Opprett ny"
 msgid "estimating time left"
 msgstr "Estimerer tid igjen"
 
+msgid "Existing files"
+msgstr "Eksisterende filer"
+
+msgid ""
+"Existing files and folders will be deleted if not selected. If both are "
+"chosen, they will be renamed."
+msgstr ""
+"Eksisterende filer og mapper blir slettet hvis de ikke er valgt. Hvis begge "
+"er valgt, får de nye navn."
+
 msgid "Existing version"
 msgstr "Gjeldende versjon"
+
+msgid "Failed to assemble the chunks together"
+msgstr "Kunne ikke sette sammen delene"
+
+msgid "Failed to upload the file"
+msgstr "Kunne ikke laste opp filen"
 
 msgid "Filenames must not end with \"{segment}\"."
 msgstr "Filnavn må ikke slutte med \"{segment}\"."
 
-msgid ""
-"If you select both versions, the incoming file will have a number added to "
-"its name."
-msgstr ""
-"Hvis du velger begge versjonene, vil den innkommende filen ha et nummer lagt"
-" til navnet."
-
 msgid "Invalid filename"
 msgstr "Ugyldig filnavn"
+
+msgid ""
+"Items with the same name already exist in {dirname}, select which to keep."
+msgstr ""
+"Elementer med samme navn finnes allerede i {dirname}. Velg hvilke som skal "
+"beholdes."
+
+msgid "Keep both"
+msgstr "Behold begge"
 
 msgid "Last modified date unknown"
 msgstr "Siste gang redigert ukjent"
@@ -83,40 +103,54 @@ msgstr "Ny"
 msgid "New filename"
 msgstr "Nytt filnavn"
 
+msgid "New files"
+msgstr "Nye filer"
+
 msgid "New version"
 msgstr "Ny versjon"
 
 msgid "paused"
 msgstr "pauset"
 
-msgid "Preview image"
-msgstr "Forhåndsvis bilde"
-
 msgid "Rename"
 msgstr "Omdøp"
+
+msgid "Replace"
+msgstr "Erstatt"
 
 msgid "Select all checkboxes"
 msgstr "Velg alle"
 
-msgid "Select all existing files"
-msgstr "Velg alle eksisterende filer"
+msgid "Select file to keep"
+msgstr "Velg filen som skal beholdes"
 
-msgid "Select all new files"
-msgstr "Velg alle nye filer"
+msgid "Select files to keep"
+msgstr "Velg filene som skal beholdes"
 
 msgid "Skip"
 msgstr "Hopp over"
 
-msgid "Skip this file"
+msgid "Skip {count} file"
 msgid_plural "Skip {count} files"
-msgstr[0] "Skip this file"
+msgstr[0] "Hopp over {count} fil"
 msgstr[1] "Hopp over {count} filer"
 
 msgid "Unknown size"
 msgstr "Ukjent størrelse"
 
+msgid "Upload"
+msgstr "Last opp"
+
 msgid "Upload files"
 msgstr "Last opp filer"
+
+msgid "Upload finished"
+msgstr "Opplasting fullført"
+
+msgid "Upload finished: {count} file uploaded"
+msgid_plural "Upload finished: {count} files uploaded"
+msgstr[0] "Opplasting fullført: {count} fil lastet opp"
+msgstr[1] "Opplasting fullført: {count} filer lastet opp"
 
 msgid "Upload folders"
 msgstr "Last opp mapper"
@@ -133,25 +167,50 @@ msgstr "Opplastingen er hoppet over"
 msgid "Upload of \"{folder}\" has been skipped"
 msgstr "Opplasting av \"{folder}\" er hoppet over"
 
+msgid "Upload of \"{name}\" finished"
+msgstr "Opplasting av \"{name}\" fullført"
+
 msgid "Upload progress"
 msgstr "Fremdrift, opplasting"
 
-msgid ""
-"When an incoming folder is selected, any conflicting files within it will "
-"also be overwritten."
-msgstr ""
-"Når en innkommende mappe velges, blir eventuelle motstridende filer i den "
-"også overskrevet."
+msgid "Upload progress: {progress}%"
+msgstr "Fremdrift, opplasting: {progress}%"
+
+msgid "Upload progress: {progress}%, total size {size}"
+msgstr "Fremdrift, opplasting: {progress}%, total størrelse {size}"
+
+msgid "Upload started"
+msgstr "Opplasting startet"
+
+msgid "Upload started: {count} file"
+msgid_plural "Upload started: {count} files"
+msgstr[0] "Opplasting startet: {count} fil"
+msgstr[1] "Opplasting startet: {count} filer"
+
+msgid "Upload started: {count} file ({size})"
+msgid_plural "Upload started: {count} files ({size})"
+msgstr[0] "Opplasting startet: {count} fil ({size})"
+msgstr[1] "Opplasting startet: {count} filer ({size})"
+
+msgid "Upload started: {name}"
+msgstr "Opplasting startet: {name}"
+
+msgid "Upload started: {name} ({size})"
+msgstr "Opplasting startet: {name} ({size})"
 
 msgid ""
-"When an incoming folder is selected, the content is written into the "
-"existing folder and a recursive conflict resolution is performed."
+"When a new folder is selected, any files within the existing folder will be "
+"overwritten, including non-conflicting files."
 msgstr ""
-"Når en innkommende mappe velges, skrives innholdet inn i den eksisterende "
-"mappen, og en rekursiv konfliktløsning utføres."
+"Når en ny mappe velges, blir alle filer i den eksisterende mappen "
+"overskrevet, også filer uten konflikt."
 
-msgid "Which files do you want to keep?"
-msgstr "Hvilke filer vil du beholde?"
+msgid ""
+"When a new folder is selected, the content is written into the existing "
+"folder and a recursive conflict resolution is performed."
+msgstr ""
+"Når en ny mappe velges, skrives innholdet inn i den eksisterende mappen, og "
+"konflikter løses rekursivt."
 
 msgid ""
 "You can either rename the file, skip this file or cancel the whole "
