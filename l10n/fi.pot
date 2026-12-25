@@ -1,13 +1,13 @@
-# 
 # Translators:
 # Joas Schilling, 2024
 # thingumy, 2024
 # teemue, 2024
-# Jiri Grönroos <jiri.gronroos@iki.fi>, 2025
+# Jiri Grönroos <jiri.gronroos@iki.fi>, 2026
+# Andy Scherzinger <info@andy-scherzinger.de>, 2026
 # 
 msgid ""
 msgstr ""
-"Last-Translator: Jiri Grönroos <jiri.gronroos@iki.fi>, 2025\n"
+"Last-Translator: Andy Scherzinger <info@andy-scherzinger.de>, 2026\n"
 "Language-Team: Finnish (Finland) (https://app.transifex.com/nextcloud/teams/64236/fi_FI/)\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: fi_FI\n"
@@ -22,16 +22,6 @@ msgstr "\"{segment}\" on kielletty tiedostotyyppi."
 msgid "\"{segment}\" is not allowed inside a file or folder name."
 msgstr "\"{segment}\" ei ole sallittu tiedoston tai hakemiston nimessä."
 
-msgid "{count} file conflict"
-msgid_plural "{count} files conflict"
-msgstr[0] "{count} tiedoston ristiriita"
-msgstr[1] "{count} tiedoston ristiriita"
-
-msgid "{count} file conflict in {dirname}"
-msgid_plural "{count} file conflicts in {dirname}"
-msgstr[0] "{count} tiedoston ristiriita kansiossa {dirname}"
-msgstr[1] "{count} tiedoston ristiriita kansiossa {dirname}"
-
 msgid "{seconds} seconds left"
 msgid_plural "{seconds} seconds left"
 msgstr[0] "{seconds} sekunti jäljellä"
@@ -43,6 +33,12 @@ msgstr "{time} jäljellä"
 
 msgid "a few seconds left"
 msgstr "muutama sekunti jäljellä"
+
+msgid "All files"
+msgstr "Kaikki tiedostot"
+
+msgid "An item with the same name already exists in {dirname}."
+msgstr "Kohde samalla nimellä on jo olemassa polussa {dirname}."
 
 msgid "assembling"
 msgstr "kootaan"
@@ -65,6 +61,16 @@ msgstr "Luo uusi"
 msgid "estimating time left"
 msgstr "arvioidaan jäljellä olevaa aikaa"
 
+msgid "Existing files"
+msgstr "Olemassa olevat tiedostot"
+
+msgid ""
+"Existing files and folders will be deleted if not selected. If both are "
+"chosen, they will be renamed."
+msgstr ""
+"Olemassa olevat tiedostot ja kansiot poistetaan, jos niitä ei valita. Jos "
+"molemmat valitaan, ne nimetään uudelleen."
+
 msgid "Existing version"
 msgstr "Olemassa oleva versio"
 
@@ -77,14 +83,17 @@ msgstr "Tiedoston lähetys epäonnistui"
 msgid "Filenames must not end with \"{segment}\"."
 msgstr "Tiedoston nimi ei saa päättyä \"{segment}\""
 
-msgid ""
-"If you select both versions, the incoming file will have a number added to "
-"its name."
-msgstr ""
-"Jos valitset molemmat versiot, saapuvan tiedoston nimeen lisätään numero."
-
 msgid "Invalid filename"
 msgstr "Kielletty/väärä tiedoston nimi"
+
+msgid ""
+"Items with the same name already exist in {dirname}, select which to keep."
+msgstr ""
+"Samannimisiä kohteita on jo olemassa polussa {dirname}. Valitse "
+"säilytettävät."
+
+msgid "Keep both"
+msgstr "Säilytä molemmat"
 
 msgid "Last modified date unknown"
 msgstr "Viimeisin muokkauspäivä on tuntematon"
@@ -95,33 +104,36 @@ msgstr "Uusi"
 msgid "New filename"
 msgstr "Uusi tiedostonimi"
 
+msgid "New files"
+msgstr "Uudet tiedostot"
+
 msgid "New version"
 msgstr "Uusi versio"
 
 msgid "paused"
 msgstr "keskeytetty"
 
-msgid "Preview image"
-msgstr "Esikatsele kuva"
-
 msgid "Rename"
 msgstr "Nimeä uudelleen"
+
+msgid "Replace"
+msgstr "Korvaa"
 
 msgid "Select all checkboxes"
 msgstr "Valitse kaikki valintaruudut"
 
-msgid "Select all existing files"
-msgstr "Valitse kaikki olemassa olevat tiedostot"
+msgid "Select file to keep"
+msgstr "Valitse säilytettävä tiedosto"
 
-msgid "Select all new files"
-msgstr "Valitse kaikki uudet tiedostot"
+msgid "Select files to keep"
+msgstr "Valitse säilytettävät tiedostot"
 
 msgid "Skip"
 msgstr "Ohita"
 
-msgid "Skip this file"
+msgid "Skip {count} file"
 msgid_plural "Skip {count} files"
-msgstr[0] "Ohita tämä tiedosto"
+msgstr[0] "Ohita {count} tiedosto"
 msgstr[1] "Ohita {count} tiedostoa"
 
 msgid "Unknown size"
@@ -132,6 +144,14 @@ msgstr "Lähetä"
 
 msgid "Upload files"
 msgstr "Lähetä tiedostoja"
+
+msgid "Upload finished"
+msgstr "Lähetys valmistui"
+
+msgid "Upload finished: {count} file uploaded"
+msgid_plural "Upload finished: {count} files uploaded"
+msgstr[0] "Lähetys valmistui: {count} tiedosto lähetetty"
+msgstr[1] "Lähetys valmistui: {count} tiedostoa lähetetty"
 
 msgid "Upload folders"
 msgstr "Lähetä kansioita"
@@ -148,25 +168,50 @@ msgstr "Lähetys on ohitettu"
 msgid "Upload of \"{folder}\" has been skipped"
 msgstr "Hakemiston \"{folder}\" lähetys on ohitettu"
 
+msgid "Upload of \"{name}\" finished"
+msgstr "Kohteen \"{name}\" lähetys valmistui"
+
 msgid "Upload progress"
 msgstr "Lähetyksen edistyminen"
 
-msgid ""
-"When an incoming folder is selected, any conflicting files within it will "
-"also be overwritten."
-msgstr ""
-"Valittuasi saapuvien kansion, kaikki ristiriitaiset tiedostot kansiossa "
-"ylikirjoitetaan."
+msgid "Upload progress: {progress}%"
+msgstr "Lähetyksen edistyminen: {progress}%"
+
+msgid "Upload progress: {progress}%, total size {size}"
+msgstr "Lähetyksen edistyminen: {progress}%, koko yhteensä {size}"
+
+msgid "Upload started"
+msgstr "Lähetys käynnistyi"
+
+msgid "Upload started: {count} file"
+msgid_plural "Upload started: {count} files"
+msgstr[0] "Lähetys käynnistyi: {count} tiedosto"
+msgstr[1] "Lähetys käynnistyi: {count} tiedostoa"
+
+msgid "Upload started: {count} file ({size})"
+msgid_plural "Upload started: {count} files ({size})"
+msgstr[0] "Lähetys käynnistyi: {count} tiedosto ({size})"
+msgstr[1] "Lähetys käynnistyi: {count} tiedostoa ({size})"
+
+msgid "Upload started: {name}"
+msgstr "Lähetys käynnistyi: {name}"
+
+msgid "Upload started: {name} ({size})"
+msgstr "Lähetys käynnistyi: {name} ({size})"
 
 msgid ""
-"When an incoming folder is selected, the content is written into the "
-"existing folder and a recursive conflict resolution is performed."
+"When a new folder is selected, any files within the existing folder will be "
+"overwritten, including non-conflicting files."
 msgstr ""
-"Valittuasi saapuvien kansion, sisältö kirjoitetaan olemassaolevaan kansioon "
-"ja suoritetaan rekursiivinen ristiriitojen poisto."
+"Kun uusi kansio valitaan, kaikki olemassa olevan kansion tiedostot "
+"korvataan, myös ne, joissa ei ole ristiriitaa."
 
-msgid "Which files do you want to keep?"
-msgstr "Mitkä tiedostot haluat säilyttää?"
+msgid ""
+"When a new folder is selected, the content is written into the existing "
+"folder and a recursive conflict resolution is performed."
+msgstr ""
+"Kun uusi kansio valitaan, sisältö kirjoitetaan olemassa olevaan kansioon ja "
+"ristiriidat ratkaistaan rekursiivisesti."
 
 msgid ""
 "You can either rename the file, skip this file or cancel the whole "
