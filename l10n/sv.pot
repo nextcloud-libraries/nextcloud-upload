@@ -161,7 +161,7 @@ msgid "Upload has been cancelled"
 msgstr "Uppladdningen har avbrutits"
 
 msgid "Upload has been skipped"
-msgstr "Uppladdningen har hoppats över"
+msgstr "Uppladdningen hoppades över"
 
 msgid "Upload of \"{folder}\" has been skipped"
 msgstr "Uppladdningen av ”{folder}” hoppades över"
