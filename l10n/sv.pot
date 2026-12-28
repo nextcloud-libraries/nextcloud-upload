@@ -173,7 +173,7 @@ msgid "Upload progress"
 msgstr "Uppladdningsförlopp"
 
 msgid "Upload progress: {progress}%"
-msgstr "Uppladdning: {progress} %"
+msgstr "Uppladdningsförlopp: {progress} %"
 
 msgid "Upload progress: {progress}%, total size {size}"
 msgstr "Uppladdning: {progress} %, total storlek {size}"
