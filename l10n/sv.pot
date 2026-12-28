@@ -167,7 +167,7 @@ msgid "Upload of \"{folder}\" has been skipped"
 msgstr "Uppladdningen av ”{folder}” hoppades över"
 
 msgid "Upload of \"{name}\" finished"
-msgstr "Uppladdningen av \"{name}\" är klar"
+msgstr "Uppladdningen av ”{name}” är klar"
 
 msgid "Upload progress"
 msgstr "Uppladdningsförlopp"
