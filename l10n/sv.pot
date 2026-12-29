@@ -148,8 +148,8 @@ msgstr "Uppladdningen är klar"
 
 msgid "Upload finished: {count} file uploaded"
 msgid_plural "Upload finished: {count} files uploaded"
-msgstr[0] "Uppladdningen är klar: {count} fil uppladdad"
-msgstr[1] "Uppladdningen är klar: {count} filer uppladdade"
+msgstr[0] "Uppladdningen är klar: {count} fil har laddats upp"
+msgstr[1] "Uppladdningen är klar: {count} filer har laddats upp"
 
 msgid "Upload folders"
 msgstr "Ladda upp mappar"
@@ -167,7 +167,7 @@ msgid "Upload of \"{folder}\" has been skipped"
 msgstr "Uppladdningen av ”{folder}” hoppades över"
 
 msgid "Upload of \"{name}\" finished"
-msgstr "Uppladdningen av \"{name}\" är klar"
+msgstr "Uppladdningen av ”{name}” är klar"
 
 msgid "Upload progress"
 msgstr "Uppladdningsförlopp"
