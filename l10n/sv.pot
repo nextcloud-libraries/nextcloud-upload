@@ -40,7 +40,7 @@ msgid "An item with the same name already exists in {dirname}."
 msgstr "Ett objekt med samma namn finns redan i {dirname}."
 
 msgid "assembling"
-msgstr "sammanställer"
+msgstr "sammanfogar"
 
 msgid "Cancel"
 msgstr "Avbryt"
