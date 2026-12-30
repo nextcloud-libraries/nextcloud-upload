@@ -2,36 +2,25 @@
 # Joas Schilling, 2024
 # guilherme ferreira, 2025
 # artur25 <arturdiogo1997@hotmail.com>, 2025
-# Sara Pestana, 2026
+# Luis Filipe Teixeira <lufilte@gmail.com>, 2026
+# Ricardo Simões <xmcorporation@gmail.com>, 2026
 # 
 msgid ""
 msgstr ""
-"Last-Translator: Sara Pestana, 2026\n"
+"Last-Translator: Ricardo Simões <xmcorporation@gmail.com>, 2026\n"
 "Language-Team: Portuguese (Portugal) (https://app.transifex.com/nextcloud/teams/64236/pt_PT/)\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: pt_PT\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
 msgid "\"{segment}\" is a forbidden file or folder name."
-msgstr "\"{segment}\" é um nome de arquivo ou pasta proibido."
+msgstr "\"{segment}\" é um nome de ficheiro ou pasta proibido."
 
 msgid "\"{segment}\" is a forbidden file type."
 msgstr "\"{segment}\" é um tipo de ficheiro proibido."
 
 msgid "\"{segment}\" is not allowed inside a file or folder name."
-msgstr "\"{segment}\" não é permitido num nome de ficheiro ou pasta."
-
-msgid "{count} file conflict"
-msgid_plural "{count} files conflict"
-msgstr[0] "Conflito em {count} ficheiro"
-msgstr[1] "Conflito em {count} ficheiros"
-msgstr[2] "Conflito em {count} ficheiros"
-
-msgid "{count} file conflict in {dirname}"
-msgid_plural "{count} file conflicts in {dirname}"
-msgstr[0] "{count} conflito de ficheiro em {dirname}"
-msgstr[1] "{count} conflitos de ficheiro em {dirname}"
-msgstr[2] "{count} conflitos de ficheiro em {dirname}"
+msgstr "\"{segment}\"  dentro do nome de um ficheiro ou pasta, não é permitido"
 
 msgid "{seconds} seconds left"
 msgid_plural "{seconds} seconds left"
@@ -45,6 +34,12 @@ msgstr "faltam {time}"
 
 msgid "a few seconds left"
 msgstr "faltam uns segundos"
+
+msgid "All files"
+msgstr "Todos os ficheiros"
+
+msgid "An item with the same name already exists in {dirname}."
+msgstr "Já existe um elemento com o mesmo nome em {dirname}."
 
 msgid "assembling"
 msgstr "montagem"
@@ -67,6 +62,16 @@ msgstr "Criar novo"
 msgid "estimating time left"
 msgstr "tempo em falta estimado"
 
+msgid "Existing files"
+msgstr "Ficheiros existentes"
+
+msgid ""
+"Existing files and folders will be deleted if not selected. If both are "
+"chosen, they will be renamed."
+msgstr ""
+"Os ficheiros e pastas existentes serão eliminados se não selecionados. Se "
+"ambos forem escolhidos, serão renomeados."
+
 msgid "Existing version"
 msgstr "Versão existente"
 
@@ -79,15 +84,16 @@ msgstr "Falha ao carregar o ficheiro"
 msgid "Filenames must not end with \"{segment}\"."
 msgstr "Os nomes de ficheiro não podem terminar em \"{segment}\"."
 
-msgid ""
-"If you select both versions, the incoming file will have a number added to "
-"its name."
-msgstr ""
-"Se selecionar ambas as versões, será adicionado um número ao nome do "
-"ficheiro recebido."
-
 msgid "Invalid filename"
 msgstr "Nome de ficheiro inválido"
+
+msgid ""
+"Items with the same name already exist in {dirname}, select which to keep."
+msgstr ""
+"Já existem itens com o mesmo nome em {dirname}, selecione qual quer manter."
+
+msgid "Keep both"
+msgstr "Manter ambos"
 
 msgid "Last modified date unknown"
 msgstr "Data da última modificação desconhecida"
@@ -98,26 +104,29 @@ msgstr "Novo"
 msgid "New filename"
 msgstr "Novo nome de ficheiro"
 
+msgid "New files"
+msgstr "Novos ficheiros"
+
 msgid "New version"
 msgstr "Nova versão"
 
 msgid "paused"
 msgstr "pausado"
 
-msgid "Preview image"
-msgstr "Pré-visualizar imagem"
-
 msgid "Rename"
 msgstr "Renomear"
+
+msgid "Replace"
+msgstr "Substituir"
 
 msgid "Select all checkboxes"
 msgstr "Selecionar todas as caixas de verificação"
 
-msgid "Select all existing files"
-msgstr "Selecionar todos os ficheiros existentes"
+msgid "Select file to keep"
+msgstr "Seleccionar o ficheiro a manter"
 
-msgid "Select all new files"
-msgstr "Selecionar todos os ficheiros novos"
+msgid "Select files to keep"
+msgstr "Seleccionar os ficheiros a manter"
 
 msgid "Skip"
 msgstr "Ignorar"
@@ -128,9 +137,6 @@ msgstr[0] "Ignorar {count} ficheiro"
 msgstr[1] "Ignorar {count} ficheiros"
 msgstr[2] "Ignorar {count} ficheiros"
 
-msgid "Skip this file"
-msgstr "Ignorar este ficheiro"
-
 msgid "Unknown size"
 msgstr "Tamanho desconhecido"
 
@@ -139,6 +145,15 @@ msgstr "Carregar"
 
 msgid "Upload files"
 msgstr "Enviar ficheiros"
+
+msgid "Upload finished"
+msgstr "Carregamento concluído"
+
+msgid "Upload finished: {count} file uploaded"
+msgid_plural "Upload finished: {count} files uploaded"
+msgstr[0] "Carregamento concluído: {count} ficheiro enviado"
+msgstr[1] "Carregamento concluído:{count} ficheiros enviados"
+msgstr[2] "Carregamento concluído: {count} ficheiro enviado"
 
 msgid "Upload folders"
 msgstr "Carregar pastas"
@@ -155,25 +170,53 @@ msgstr "O carregamento foi ignorado"
 msgid "Upload of \"{folder}\" has been skipped"
 msgstr "O carregamento da pasta \"{folder}\" foi ignorado"
 
+msgid "Upload of \"{name}\" finished"
+msgstr "O envio de \"{name}\" foi concluído"
+
 msgid "Upload progress"
 msgstr "Progresso do carregamento"
 
-msgid ""
-"When an incoming folder is selected, any conflicting files within it will "
-"also be overwritten."
-msgstr ""
-"Ao selecionar uma pasta recebida, quaisquer ficheiros em conflito no seu "
-"interior também serão sobrescritos."
+msgid "Upload progress: {progress}%"
+msgstr "Progresso de envio: {progress}%"
+
+msgid "Upload progress: {progress}%, total size {size}"
+msgstr "Progresso de envio: {progress}%, tamanho total {size}"
+
+msgid "Upload started"
+msgstr "Carregamento iniciado"
+
+msgid "Upload started: {count} file"
+msgid_plural "Upload started: {count} files"
+msgstr[0] "Envio iniciado: {count} ficheiro"
+msgstr[1] "Envio iniciado: {count} ficheiros"
+msgstr[2] "Envio iniciado: {count} ficheiros"
+
+msgid "Upload started: {count} file ({size})"
+msgid_plural "Upload started: {count} files ({size})"
+msgstr[0] "Envio iniciado: {count} ficheiro ({size})"
+msgstr[1] "Envio iniciado: {count} ficheiros ({size})"
+msgstr[2] "Envio iniciado: {count} ficheiros ({size})"
+
+msgid "Upload started: {name}"
+msgstr "Envio iniciado: {name}"
+
+msgid "Upload started: {name} ({size})"
+msgstr "Envio iniciado: {name} ({size})"
 
 msgid ""
-"When an incoming folder is selected, the content is written into the "
-"existing folder and a recursive conflict resolution is performed."
+"When a new folder is selected, any files within the existing folder will be "
+"overwritten, including non-conflicting files."
 msgstr ""
-"Ao selecionar uma pasta recebida, o conteúdo é escrito na pasta existente e "
-"é efetuada uma resolução de conflitos recursiva."
+"Quando for seleccionada uma nova pasta, todos os ficheiros contidos na pasta"
+" existente serão substituídos, incluindo os ficheiros que não estejam em "
+"conflito."
 
-msgid "Which files do you want to keep?"
-msgstr "Quais ficheiros pretende manter?"
+msgid ""
+"When a new folder is selected, the content is written into the existing "
+"folder and a recursive conflict resolution is performed."
+msgstr ""
+"Quando é seleccionada uma nova pasta, o conteúdo é gravado na pasta "
+"existente e é realizada uma resolução recursiva de conflitos."
 
 msgid ""
 "You can either rename the file, skip this file or cancel the whole "
