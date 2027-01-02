@@ -55,7 +55,7 @@ msgid "Continue"
 msgstr "Fortsätt"
 
 msgid "Create new"
-msgstr "Skapa ny"
+msgstr "Skapa en ny"
 
 msgid "estimating time left"
 msgstr "beräknar återstående tid"
@@ -121,10 +121,10 @@ msgid "Select all checkboxes"
 msgstr "Markera alla kryssrutor"
 
 msgid "Select file to keep"
-msgstr "Välj fil att behålla"
+msgstr "Välj vilken fil som ska behållas"
 
 msgid "Select files to keep"
-msgstr "Välj filer att behålla"
+msgstr "Välj vilka filer som ska behållas"
 
 msgid "Skip"
 msgstr "Hoppa över"
