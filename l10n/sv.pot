@@ -170,7 +170,7 @@ msgid "Upload of \"{name}\" finished"
 msgstr "Uppladdningen av ”{name}” är klar"
 
 msgid "Upload progress"
-msgstr "Uppladdningsförlopp"
+msgstr "Uppladdningens förlopp"
 
 msgid "Upload progress: {progress}%"
 msgstr "Uppladdningsförlopp: {progress} %"
