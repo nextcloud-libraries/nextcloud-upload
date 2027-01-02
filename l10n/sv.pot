@@ -94,7 +94,7 @@ msgid "Keep both"
 msgstr "Behåll båda"
 
 msgid "Last modified date unknown"
-msgstr "Datumet för den senaste ändringen är okänt"
+msgstr "Senaste ändringsdatum är okänt"
 
 msgid "New"
 msgstr "Ny"
@@ -173,7 +173,7 @@ msgid "Upload progress"
 msgstr "Uppladdningens förlopp"
 
 msgid "Upload progress: {progress}%"
-msgstr "Uppladdningsförlopp: {progress} %"
+msgstr "Uppladdning: {progress} %"
 
 msgid "Upload progress: {progress}%, total size {size}"
 msgstr "Uppladdning: {progress} %, total storlek {size}"
