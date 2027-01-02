@@ -55,7 +55,7 @@ msgid "Continue"
 msgstr "Fortsätt"
 
 msgid "Create new"
-msgstr "Skapa ny"
+msgstr "Skapa en ny"
 
 msgid "estimating time left"
 msgstr "beräknar återstående tid"
