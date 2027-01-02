@@ -2,11 +2,11 @@
 # Joas Schilling, 2024
 # Magnus Höglund, 2025
 # Jonatan Nyberg, 2026
-# Daniel Nylander <po@danielnylander.se>, 2026
+# Daniel Nylander <po@danielnylander.se>, 2027
 # 
 msgid ""
 msgstr ""
-"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2027\n"
 "Language-Team: Swedish (https://app.transifex.com/nextcloud/teams/64236/sv/)\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: sv\n"
@@ -161,10 +161,10 @@ msgid "Upload has been cancelled"
 msgstr "Uppladdningen har avbrutits"
 
 msgid "Upload has been skipped"
-msgstr "Uppladdningen hoppades över"
+msgstr "Uppladdningen har hoppats över"
 
 msgid "Upload of \"{folder}\" has been skipped"
-msgstr "Uppladdningen av ”{folder}” hoppades över"
+msgstr "Uppladdningen av ”{folder}” har hoppats över"
 
 msgid "Upload of \"{name}\" finished"
 msgstr "Uppladdningen av ”{name}” är klar"
